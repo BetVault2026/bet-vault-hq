@@ -1,36 +1,9 @@
 {
-  "updated_utc": "2026-11-28 12:55",
+  "updated_utc": "2026-11-28 18:46",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
   "matches": [
-    {
-      "kickoff_utc": "2026-11-07T15:00:00+00:00",
-      "kickoff_uk": "07 Nov 15:00",
-      "home": "FC Arsenal",
-      "away": "Hull City",
-      "score": "1–0",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-11-07T15:00:00+00:00",
-      "kickoff_uk": "07 Nov 15:00",
-      "home": "Fulham FC",
-      "away": "Newcastle United FC",
-      "score": "1–1",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-11-07T17:30:00+00:00",
-      "kickoff_uk": "07 Nov 17:30",
-      "home": "Nottingham Forest",
-      "away": "Manchester City",
-      "score": "3–1",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
     {
       "kickoff_utc": "2026-11-08T14:00:00+00:00",
       "kickoff_uk": "08 Nov 14:00",
@@ -227,8 +200,9 @@
       "kickoff_uk": "28 Nov 15:00",
       "home": "Manchester United FC",
       "away": "Brentford F.C.",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "0–4",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-28T17:30:00+00:00",
@@ -445,6 +419,38 @@
       "away": "FC Arsenal",
       "score": null,
       "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-12T15:00:00+00:00",
+      "kickoff_uk": "12 Dec 15:00",
+      "home": "Fulham FC",
+      "away": "Brentford F.C.",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-12T15:00:00+00:00",
+      "kickoff_uk": "12 Dec 15:00",
+      "home": "Ipswich Town",
+      "away": "Newcastle United FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-12T15:00:00+00:00",
+      "kickoff_uk": "12 Dec 15:00",
+      "home": "FC Liverpool",
+      "away": "Leeds United",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-12T17:30:00+00:00",
+      "kickoff_uk": "12 Dec 17:30",
+      "home": "Manchester City",
+      "away": "Chelsea FC",
+      "score": null,
+      "status": "Scheduled / in progress"
     }
   ],
   "standings": [
@@ -539,6 +545,24 @@
       "gd": 5
     },
     {
+      "team": "Brentford F.C.",
+      "played": 12,
+      "won": 5,
+      "drawn": 4,
+      "lost": 3,
+      "gf": 23,
+      "ga": 11,
+      "points": 19,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "gd": 12
+    },
+    {
       "team": "Leeds United",
       "played": 11,
       "won": 4,
@@ -555,24 +579,6 @@
         "W"
       ],
       "gd": 5
-    },
-    {
-      "team": "Brentford F.C.",
-      "played": 11,
-      "won": 4,
-      "drawn": 4,
-      "lost": 3,
-      "gf": 19,
-      "ga": 11,
-      "points": 16,
-      "form": [
-        "L",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "gd": 8
     },
     {
       "team": "Chelsea FC",
@@ -774,21 +780,21 @@
     },
     {
       "team": "Manchester United FC",
-      "played": 11,
+      "played": 12,
       "won": 1,
       "drawn": 5,
-      "lost": 5,
+      "lost": 6,
       "gf": 14,
-      "ga": 23,
+      "ga": 27,
       "points": 8,
       "form": [
-        "D",
         "L",
         "L",
         "D",
+        "L",
         "L"
       ],
-      "gd": -9
+      "gd": -13
     },
     {
       "team": "Crystal Palace FC",
