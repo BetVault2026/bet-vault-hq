@@ -1,21 +1,30 @@
 {
-  "updated_utc": "2026-11-27T07:48:52.712482+00:00",
+  "updated_utc": "2026-11-29T07:42:00.797718+00:00",
   "source": "https://openboxing.org/api",
   "coverage": "World-title boxing only",
   "upcoming": [
     {
-      "date": "2026-11-28",
-      "boxer_a": "Agit Kabayel",
-      "boxer_b": "Nelson Hysa",
-      "status": "SCHEDULED",
-      "winner": null,
-      "method": null,
-      "weight": "Heavyweight"
-    },
-    {
       "date": "2026-11-29",
       "boxer_a": "Kenshiro Teraji",
       "boxer_b": "Jassiel Ramon Amador Gamez",
+      "status": "SCHEDULED",
+      "winner": null,
+      "method": null,
+      "weight": "Super Flyweight"
+    },
+    {
+      "date": "2026-11-29",
+      "boxer_a": "Riku Masuda",
+      "boxer_b": "Seiya Tsutsumi",
+      "status": "SCHEDULED",
+      "winner": null,
+      "method": null,
+      "weight": "Bantamweight"
+    },
+    {
+      "date": "2026-11-29",
+      "boxer_a": "David Jimenez",
+      "boxer_b": "Seigo Yuri Akui",
       "status": "SCHEDULED",
       "winner": null,
       "method": null,
@@ -94,6 +103,24 @@
       "weight": "Welterweight"
     },
     {
+      "date": "2027-01-09",
+      "boxer_a": "Oscar Collazo",
+      "boxer_b": "Joey Canoy",
+      "status": "SCHEDULED",
+      "winner": null,
+      "method": null,
+      "weight": "Minimumweight"
+    },
+    {
+      "date": "2027-01-11",
+      "boxer_a": "Shokichi Iwata",
+      "boxer_b": "Rene Santiago",
+      "status": "SCHEDULED",
+      "winner": null,
+      "method": null,
+      "weight": "Light Flyweight"
+    },
+    {
       "date": "2027-01-23",
       "boxer_a": "Jacob Bank",
       "boxer_b": "Zhanibek Alimkhanuly",
@@ -101,6 +128,15 @@
       "winner": null,
       "method": null,
       "weight": "Super Middleweight"
+    },
+    {
+      "date": "2027-01-30",
+      "boxer_a": "Daniel Dubois",
+      "boxer_b": "Joseph Parker",
+      "status": "SCHEDULED",
+      "winner": null,
+      "method": null,
+      "weight": "Heavyweight"
     },
     {
       "date": "2027-02-27",
@@ -113,6 +149,42 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-11-28",
+      "boxer_a": "Agit Kabayel",
+      "boxer_b": "Nelson Hysa",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "TKO",
+      "weight": "Heavyweight"
+    },
+    {
+      "date": "2026-11-27",
+      "boxer_a": "Andy Cruz",
+      "boxer_b": "Artur Subkhankulov",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "SD",
+      "weight": "Lightweight"
+    },
+    {
+      "date": "2026-11-26",
+      "boxer_a": "Masamichi Yabuki",
+      "boxer_b": "Miel Fajardo",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "UD",
+      "weight": "Flyweight"
+    },
+    {
+      "date": "2026-11-26",
+      "boxer_a": "Takeshi Ishii",
+      "boxer_b": "Zyvyr Medecilo",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "UD",
+      "weight": "Minimumweight"
+    },
     {
       "date": "2026-11-14",
       "boxer_a": "Anthony Olascuaga",
@@ -346,42 +418,6 @@
       "winner": "BOXER A",
       "method": "UD",
       "weight": "Super Welterweight"
-    },
-    {
-      "date": "2026-07-20",
-      "boxer_a": "Kenshiro Teraji",
-      "boxer_b": "Israel Gonzalez",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "UD",
-      "weight": "Super Flyweight"
-    },
-    {
-      "date": "2026-07-20",
-      "boxer_a": "Riku Masuda",
-      "boxer_b": "Daigo Higa",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "SD",
-      "weight": "Bantamweight"
-    },
-    {
-      "date": "2026-07-20",
-      "boxer_a": "Shokichi Iwata",
-      "boxer_b": "Erik Badillo",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "TKO",
-      "weight": "Light Flyweight"
-    },
-    {
-      "date": "2026-07-11",
-      "boxer_a": "Murat Gassiev",
-      "boxer_b": "Peter Kadiru",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "TKO",
-      "weight": "Heavyweight"
     }
   ],
   "champions": [
@@ -399,11 +435,6 @@
       "name": "Oleksandr Usyk",
       "weight": "Heavyweight",
       "organisation": "The Ring"
-    },
-    {
-      "name": "Oscar Collazo",
-      "weight": "Minimumweight",
-      "organisation": "WBO"
     },
     {
       "name": "Naoya Inoue",
@@ -628,7 +659,7 @@
     {
       "name": "David Jimenez",
       "weight": "Super Flyweight",
-      "organisation": "WBA Regular"
+      "organisation": "WBA"
     },
     {
       "name": "Liam Paro",
@@ -756,9 +787,19 @@
       "organisation": "WBC"
     },
     {
+      "name": "Ryusei Matsumoto",
+      "weight": "Minimumweight",
+      "organisation": "WBO"
+    },
+    {
       "name": "Willy Hutchinson",
       "weight": "Light Heavyweight",
       "organisation": "WBC"
+    },
+    {
+      "name": "Andy Cruz",
+      "weight": "Lightweight",
+      "organisation": "IBF"
     }
   ]
 }
