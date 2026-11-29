@@ -1,54 +1,9 @@
 {
-  "updated_utc": "2026-11-28 18:46",
+  "updated_utc": "2026-11-29 18:49",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
   "matches": [
-    {
-      "kickoff_utc": "2026-11-08T14:00:00+00:00",
-      "kickoff_uk": "08 Nov 14:00",
-      "home": "Brighton & Hove Albion",
-      "away": "Brentford F.C.",
-      "score": "2–0",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-11-08T14:00:00+00:00",
-      "kickoff_uk": "08 Nov 14:00",
-      "home": "Crystal Palace FC",
-      "away": "FC Liverpool",
-      "score": "1–3",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-11-08T14:00:00+00:00",
-      "kickoff_uk": "08 Nov 14:00",
-      "home": "Ipswich Town",
-      "away": "AFC Bournemouth",
-      "score": "1–2",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-11-08T14:00:00+00:00",
-      "kickoff_uk": "08 Nov 14:00",
-      "home": "Sunderland",
-      "away": "Chelsea FC",
-      "score": "1–0",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-11-08T16:30:00+00:00",
-      "kickoff_uk": "08 Nov 16:30",
-      "home": "Manchester United FC",
-      "away": "Aston Villa",
-      "score": "4–4",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
     {
       "kickoff_utc": "2026-11-21T12:30:00+00:00",
       "kickoff_uk": "21 Nov 12:30",
@@ -56,11 +11,7 @@
       "away": "Fulham FC",
       "score": "1–1",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-21T15:00:00+00:00",
@@ -69,11 +20,7 @@
       "away": "Nottingham Forest",
       "score": "2–0",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-21T15:00:00+00:00",
@@ -82,11 +29,7 @@
       "away": "Sunderland",
       "score": "0–0",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-21T15:00:00+00:00",
@@ -95,11 +38,7 @@
       "away": "Leeds United",
       "score": "1–4",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-21T15:00:00+00:00",
@@ -108,11 +47,7 @@
       "away": "Crystal Palace FC",
       "score": "3–2",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-21T15:00:00+00:00",
@@ -121,11 +56,7 @@
       "away": "Ipswich Town",
       "score": "2–0",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-21T17:30:00+00:00",
@@ -134,11 +65,7 @@
       "away": "FC Arsenal",
       "score": "2–2",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-22T14:00:00+00:00",
@@ -147,11 +74,7 @@
       "away": "Brighton & Hove Albion",
       "score": "2–0",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-22T16:30:00+00:00",
@@ -160,11 +83,7 @@
       "away": "Manchester United FC",
       "score": "4–0",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-23T20:00:00+00:00",
@@ -173,27 +92,25 @@
       "away": "Everton FC",
       "score": "4–0",
       "status": "Finished",
-      "score_source": "RTÉ Sport / The Guardian",
-      "score_sources": [
-        "https://www.rte.ie/sport/results/soccer/premier-league/36781/results/",
-        "https://www.theguardian.com/football/premierleague/results"
-      ]
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-27T20:00:00+00:00",
       "kickoff_uk": "27 Nov 20:00",
       "home": "Nottingham Forest",
       "away": "Chelsea FC",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "3–2",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-28T15:00:00+00:00",
       "kickoff_uk": "28 Nov 15:00",
       "home": "Leeds United",
       "away": "Coventry City",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "3–0",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-11-28T15:00:00+00:00",
@@ -451,6 +368,38 @@
       "away": "Chelsea FC",
       "score": null,
       "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-13T14:00:00+00:00",
+      "kickoff_uk": "13 Dec 14:00",
+      "home": "FC Arsenal",
+      "away": "AFC Bournemouth",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-13T14:00:00+00:00",
+      "kickoff_uk": "13 Dec 14:00",
+      "home": "Brighton & Hove Albion",
+      "away": "Everton FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-13T14:00:00+00:00",
+      "kickoff_uk": "13 Dec 14:00",
+      "home": "Sunderland",
+      "away": "Nottingham Forest",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-13T16:30:00+00:00",
+      "kickoff_uk": "13 Dec 16:30",
+      "home": "Coventry City",
+      "away": "Aston Villa",
+      "score": null,
+      "status": "Scheduled / in progress"
     }
   ],
   "standings": [
@@ -527,6 +476,24 @@
       "gd": 8
     },
     {
+      "team": "Leeds United",
+      "played": 12,
+      "won": 5,
+      "drawn": 5,
+      "lost": 2,
+      "gf": 17,
+      "ga": 9,
+      "points": 20,
+      "form": [
+        "D",
+        "L",
+        "W",
+        "W",
+        "W"
+      ],
+      "gd": 8
+    },
+    {
       "team": "AFC Bournemouth",
       "played": 11,
       "won": 6,
@@ -563,40 +530,22 @@
       "gd": 12
     },
     {
-      "team": "Leeds United",
-      "played": 11,
-      "won": 4,
-      "drawn": 5,
-      "lost": 2,
-      "gf": 14,
-      "ga": 9,
-      "points": 17,
-      "form": [
-        "D",
-        "D",
-        "L",
-        "W",
-        "W"
-      ],
-      "gd": 5
-    },
-    {
       "team": "Chelsea FC",
-      "played": 11,
+      "played": 12,
       "won": 5,
       "drawn": 1,
-      "lost": 5,
-      "gf": 20,
-      "ga": 20,
+      "lost": 6,
+      "gf": 22,
+      "ga": 23,
       "points": 16,
       "form": [
-        "W",
         "L",
         "W",
+        "L",
         "L",
         "L"
       ],
-      "gd": 0
+      "gd": -1
     },
     {
       "team": "Everton FC",
@@ -689,22 +638,40 @@
       "gd": -3
     },
     {
-      "team": "Coventry City",
-      "played": 11,
-      "won": 4,
-      "drawn": 0,
-      "lost": 7,
-      "gf": 13,
-      "ga": 21,
+      "team": "Nottingham Forest",
+      "played": 12,
+      "won": 3,
+      "drawn": 3,
+      "lost": 6,
+      "gf": 12,
+      "ga": 17,
       "points": 12,
       "form": [
-        "L",
+        "D",
         "L",
         "W",
         "L",
         "W"
       ],
-      "gd": -8
+      "gd": -5
+    },
+    {
+      "team": "Coventry City",
+      "played": 12,
+      "won": 4,
+      "drawn": 0,
+      "lost": 8,
+      "gf": 13,
+      "ga": 24,
+      "points": 12,
+      "form": [
+        "L",
+        "W",
+        "L",
+        "W",
+        "L"
+      ],
+      "gd": -11
     },
     {
       "team": "Fulham FC",
@@ -741,24 +708,6 @@
         "L"
       ],
       "gd": -7
-    },
-    {
-      "team": "Nottingham Forest",
-      "played": 11,
-      "won": 2,
-      "drawn": 3,
-      "lost": 6,
-      "gf": 9,
-      "ga": 15,
-      "points": 9,
-      "form": [
-        "L",
-        "D",
-        "L",
-        "W",
-        "L"
-      ],
-      "gd": -6
     },
     {
       "team": "Sunderland",
