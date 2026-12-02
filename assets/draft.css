@@ -67,3 +67,23 @@ img{max-width:100%}.feature-card,.detail-panel,.calculator-panel,.book,.operator
 
 /* Round two: improve foreground contrast and keyboard visibility. */
 :root{--muted:#d0dce1}.eyebrow,.kicker,.section-head a,.sport-tile em,.source a,.foot-email{color:#ffe48a}.fine,.source,.tiny,.sport-disclaimer,.sport-updated,.strip-item small,.footnav a{color:#d0dce1}.panel p,.book p,.sport-tile span{color:#e0e8eb}.gold-btn{background:#ffda65;color:#100d06;border-color:#ffe48a}.gold-btn:hover{background:#ffe48a;filter:none}a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible,summary:focus-visible{outline:3px solid #fff1af;outline-offset:3px}.socials span{color:#d0dce1;border-color:#9b8450}#member input::placeholder,#member textarea::placeholder{color:#bfcbd0}#member input:not([type=checkbox]):not([type=hidden]),#member textarea{min-height:44px} .site-risk a{display:inline-block;padding:4px 0}@media(max-width:650px){.footnav a{min-height:44px;display:inline-flex;align-items:center}.gold-btn{min-height:44px}.hero-copy{min-width:0}.nav a{overflow-wrap:anywhere}}
+
+/* Keep desktop navigation on one row, with scrolling on smaller tablets. */
+@media (min-width: 651px) {
+  .head > .nav {
+    flex-wrap: nowrap;
+    gap: 8px;
+    min-width: 0;
+    max-width: 100%;
+    overflow-x: auto;
+    padding: 4px;
+  }
+  .head > .nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+@media (min-width: 1101px) {
+  .head { gap: 12px; }
+  .head > .nav a { font-size: 11px; }
+}
