@@ -96,3 +96,12 @@ img{max-width:100%}.feature-card,.detail-panel,.calculator-panel,.book,.operator
 @media (min-width: 1200px) {
   .head > .nav { display: flex; gap: 7px; }
 }
+
+/* Keep readable desktop labels and move the whole menu below the logo when needed. */
+@media (min-width: 651px) {
+  .head > .nav a { font-size: 12px; }
+}
+@media (min-width: 1200px) {
+  .head { flex-wrap: wrap; }
+  .head > .nav { flex: 0 0 auto; }
+}
