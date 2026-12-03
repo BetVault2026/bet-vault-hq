@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-11-30T08:06:13.749371+00:00",
+  "updated_utc": "2026-12-03T09:05:22.819087+00:00",
   "source": "https://openboxing.org/api",
   "coverage": "World-title boxing only",
   "upcoming": [
@@ -122,6 +122,33 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-11-29",
+      "boxer_a": "Kenshiro Teraji",
+      "boxer_b": "Jassiel Ramon Amador Gamez",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "TKO",
+      "weight": "Super Flyweight"
+    },
+    {
+      "date": "2026-11-29",
+      "boxer_a": "Riku Masuda",
+      "boxer_b": "Seiya Tsutsumi",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "UD",
+      "weight": "Bantamweight"
+    },
+    {
+      "date": "2026-11-29",
+      "boxer_a": "David Jimenez",
+      "boxer_b": "Seigo Yuri Akui",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "UD",
+      "weight": "Super Flyweight"
+    },
     {
       "date": "2026-11-28",
       "boxer_a": "Agit Kabayel",
@@ -364,33 +391,6 @@
       "winner": "BOXER A",
       "method": "UD",
       "weight": "Lightweight"
-    },
-    {
-      "date": "2026-08-01",
-      "boxer_a": "William Zepeda",
-      "boxer_b": "Lamont Roach Jr",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "UD",
-      "weight": "Lightweight"
-    },
-    {
-      "date": "2026-07-25",
-      "boxer_a": "Hamzah Sheeraz",
-      "boxer_b": "Simon Zachenhuber",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "MD",
-      "weight": "Super Middleweight"
-    },
-    {
-      "date": "2026-07-25",
-      "boxer_a": "Josh Kelly",
-      "boxer_b": "Caoimhin Agyarko",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "UD",
-      "weight": "Super Welterweight"
     }
   ],
   "champions": [
