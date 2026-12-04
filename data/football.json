@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-03 02:13",
+  "updated_utc": "2026-12-04 02:11",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -270,8 +270,9 @@
       "kickoff_uk": "03 Dec 20:00",
       "home": "Tottenham Hotspur FC",
       "away": "Fulham FC",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "1–1",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-05T12:30:00+00:00",
@@ -562,6 +563,24 @@
       "gd": 6
     },
     {
+      "team": "Tottenham Hotspur FC",
+      "played": 13,
+      "won": 5,
+      "drawn": 4,
+      "lost": 4,
+      "gf": 15,
+      "ga": 12,
+      "points": 19,
+      "form": [
+        "W",
+        "L",
+        "W",
+        "W",
+        "D"
+      ],
+      "gd": 3
+    },
+    {
       "team": "Chelsea FC",
       "played": 13,
       "won": 6,
@@ -612,24 +631,6 @@
         "W",
         "W",
         "D"
-      ],
-      "gd": 3
-    },
-    {
-      "team": "Tottenham Hotspur FC",
-      "played": 12,
-      "won": 5,
-      "drawn": 3,
-      "lost": 4,
-      "gf": 14,
-      "ga": 11,
-      "points": 18,
-      "form": [
-        "W",
-        "W",
-        "L",
-        "W",
-        "W"
       ],
       "gd": 3
     },
@@ -706,6 +707,24 @@
       "gd": -5
     },
     {
+      "team": "Fulham FC",
+      "played": 13,
+      "won": 2,
+      "drawn": 6,
+      "lost": 5,
+      "gf": 13,
+      "ga": 16,
+      "points": 12,
+      "form": [
+        "D",
+        "D",
+        "D",
+        "L",
+        "D"
+      ],
+      "gd": -3
+    },
+    {
       "team": "Ipswich Town",
       "played": 13,
       "won": 3,
@@ -722,24 +741,6 @@
         "L"
       ],
       "gd": -9
-    },
-    {
-      "team": "Fulham FC",
-      "played": 12,
-      "won": 2,
-      "drawn": 5,
-      "lost": 5,
-      "gf": 12,
-      "ga": 15,
-      "points": 11,
-      "form": [
-        "W",
-        "D",
-        "D",
-        "D",
-        "L"
-      ],
-      "gd": -3
     },
     {
       "team": "Sunderland",
