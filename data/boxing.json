@@ -1,17 +1,8 @@
 {
-  "updated_utc": "2026-12-03T09:05:22.819087+00:00",
+  "updated_utc": "2026-12-05T07:42:09.206531+00:00",
   "source": "https://openboxing.org/api",
   "coverage": "World-title boxing only",
   "upcoming": [
-    {
-      "date": "2026-12-04",
-      "boxer_a": "Aaron McKenna",
-      "boxer_b": "Jevgenijs Aleksejevs",
-      "status": "SCHEDULED",
-      "winner": null,
-      "method": null,
-      "weight": "Middleweight"
-    },
     {
       "date": "2026-12-05",
       "boxer_a": "David Benavidez",
