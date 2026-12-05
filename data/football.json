@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-04 02:11",
+  "updated_utc": "2026-12-05 12:57",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -431,6 +431,14 @@
       "kickoff_uk": "14 Dec 20:00",
       "home": "Hull City",
       "away": "Tottenham Hotspur FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-19T12:30:00+00:00",
+      "kickoff_uk": "19 Dec 12:30",
+      "home": "Brentford F.C.",
+      "away": "Newcastle United FC",
       "score": null,
       "status": "Scheduled / in progress"
     }
