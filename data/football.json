@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-05 18:49",
+  "updated_utc": "2026-12-06 07:05",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -307,8 +307,8 @@
       "status": "Scheduled / in progress"
     },
     {
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "kickoff_uk": "05 Dec 15:00",
+      "kickoff_utc": "2026-12-05T16:35:00+00:00",
+      "kickoff_uk": "05 Dec 16:35",
       "home": "Manchester United FC",
       "away": "Coventry City",
       "score": null,
