@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 07:05",
+  "updated_utc": "2026-12-06 18:47",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -471,6 +471,38 @@
       "kickoff_uk": "19 Dec 17:30",
       "home": "FC Liverpool",
       "away": "Tottenham Hotspur FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "kickoff_uk": "20 Dec 14:00",
+      "home": "Brighton & Hove Albion",
+      "away": "Ipswich Town",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "kickoff_uk": "20 Dec 14:00",
+      "home": "Nottingham Forest",
+      "away": "Everton FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "kickoff_uk": "20 Dec 14:00",
+      "home": "Sunderland",
+      "away": "Crystal Palace FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-20T16:30:00+00:00",
+      "kickoff_uk": "20 Dec 16:30",
+      "home": "FC Arsenal",
+      "away": "Manchester United FC",
       "score": null,
       "status": "Scheduled / in progress"
     }
