@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06T07:40:56.180094+00:00",
+  "updated_utc": "2026-12-07T08:06:56.888823+00:00",
   "source": "https://openboxing.org/api",
   "coverage": "World-title boxing only",
   "upcoming": [
@@ -104,6 +104,24 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-05",
+      "boxer_a": "David Benavidez",
+      "boxer_b": "Michal Cieslak",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "TKO",
+      "weight": "Cruiserweight"
+    },
+    {
+      "date": "2026-12-04",
+      "boxer_a": "Aaron McKenna",
+      "boxer_b": "Jevgenijs Aleksejevs",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "UD",
+      "weight": "Middleweight"
+    },
     {
       "date": "2026-11-29",
       "boxer_a": "Kenshiro Teraji",
@@ -355,24 +373,6 @@
       "winner": "BOXER A",
       "method": "MD",
       "weight": "Welterweight"
-    },
-    {
-      "date": "2026-08-08",
-      "boxer_a": "Aaron McKenna",
-      "boxer_b": "Etinosa Oliha",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "UD",
-      "weight": "Middleweight"
-    },
-    {
-      "date": "2026-08-01",
-      "boxer_a": "Raymond Muratalla",
-      "boxer_b": "Robson Conceicao",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "UD",
-      "weight": "Lightweight"
     }
   ],
   "champions": [
@@ -687,11 +687,6 @@
       "organisation": "WBA Super"
     },
     {
-      "name": "Michal Cieslak",
-      "weight": "Cruiserweight",
-      "organisation": "WBC"
-    },
-    {
       "name": "Ricardo Malajika",
       "weight": "Super Flyweight",
       "organisation": "WBC"
@@ -755,6 +750,11 @@
       "name": "Andy Cruz",
       "weight": "Lightweight",
       "organisation": "IBF"
+    },
+    {
+      "name": "David Benavidez",
+      "weight": "Cruiserweight",
+      "organisation": "WBC"
     }
   ]
 }
