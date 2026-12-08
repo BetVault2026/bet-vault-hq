@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-06 18:47",
+  "updated_utc": "2026-12-08 01:07",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -503,6 +503,14 @@
       "kickoff_uk": "20 Dec 16:30",
       "home": "FC Arsenal",
       "away": "Manchester United FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-21T20:00:00+00:00",
+      "kickoff_uk": "21 Dec 20:00",
+      "home": "Chelsea FC",
+      "away": "Aston Villa",
       "score": null,
       "status": "Scheduled / in progress"
     }
