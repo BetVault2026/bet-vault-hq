@@ -1,0 +1,12 @@
+.cookie-preferences{position:fixed;z-index:999;inset:auto 1rem 1rem auto;width:min(36rem,calc(100% - 2rem));max-height:calc(100dvh - 2rem);overflow:auto;background:#fff;color:#15253b;padding:1.1rem;border:1px solid #9eabbd;border-radius:.55rem;box-shadow:0 10px 36px #0004;box-sizing:border-box}
+.cookie-preferences h2{font:700 1.25rem system-ui;margin:0 0 .65rem;color:inherit}
+.cookie-preferences p{font:400 .94rem/1.45 system-ui;margin:.65rem 0;color:inherit}
+.cookie-preferences a{color:#163d6a;text-decoration:underline}
+.cookie-preferences button{font:600 .88rem system-ui;color:#fff;background:#162941;border:1px solid #162941;border-radius:.35rem;padding:.65rem .8rem;cursor:pointer}
+.cookie-preferences :focus-visible,.cookie-settings-link:focus-visible{outline:3px solid #477dcb;outline-offset:3px}
+.cookie-preferences .cookie-actions{display:flex;flex-wrap:wrap;gap:.5rem}
+.cookie-preferences form{margin-top:1rem}
+.cookie-preferences label{display:flex;align-items:center;gap:.5rem;margin:.55rem 0;font:.9rem system-ui;color:inherit}
+.cookie-preferences input{width:auto;margin:0;accent-color:#162941}
+.cookie-preferences[hidden],.cookie-preferences form[hidden]{display:none!important}
+.cookie-settings-link{font:inherit;color:inherit;background:transparent;border:0;text-decoration:underline;padding:.4rem;cursor:pointer}
