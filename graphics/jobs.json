@@ -1,3 +1,32 @@
 [
-  {"id":"2026-12-09-liverpool-porto-verdict","date":"2026-12-09","home":"Liverpool","away":"Porto","kind":"verdict","market":"goals","threshold":3,"score":[1,2],"final_verified":true,"prediction_verified":true}
+  {
+    "id": "2026-12-09-liverpool-porto-verdict",
+    "date": "2026-12-09",
+    "home": "Liverpool",
+    "away": "Porto",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      1,
+      2
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-09-arsenal-real-madrid-verdict",
+    "date": "2026-12-09",
+    "home": "Arsenal",
+    "away": "Real Madrid",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      2,
+      4
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  }
 ]
