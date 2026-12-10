@@ -28,5 +28,35 @@
     ],
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-10-jagiellonia-crystal-palace-verdict",
+    "date": "2026-12-10",
+    "home": "Jagiellonia Białystok",
+    "away": "Crystal Palace",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      2,
+      2
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-10-bournemouth-viktoria-plzen-verdict",
+    "date": "2026-12-10",
+    "home": "Bournemouth",
+    "away": "Viktoria Plzeň",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      2,
+      3
+    ],
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
