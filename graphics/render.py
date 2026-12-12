@@ -64,7 +64,7 @@ def render(job):
             count=a+b if market=="goals" else job.get("actual")
             if type(count)!=int or count<0 or count>200: raise ValueError("Invalid actual count")
             correct=count>=threshold
-            actual=f"{count} {market} in total"
+            actual=f"{count} {market[:-1] if count == 1 else market} in total"
         im=Image.open(ROOT/"templates"/("correct.jpg" if correct else "missed.jpg")).convert("RGB")
         if correct:
             fit(im,day.strftime("%d %B %Y").upper(),(350,270,730,314),True,"#140d04",.75)
