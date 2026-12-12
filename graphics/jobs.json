@@ -58,5 +58,35 @@
     ],
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-11-everton-arsenal-women-verdict",
+    "date": "2026-12-11",
+    "home": "Everton Women",
+    "away": "Arsenal Women",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      1,
+      4
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-11-tottenham-charlton-women-verdict",
+    "date": "2026-12-11",
+    "home": "Tottenham Women",
+    "away": "Charlton Athletic Women",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      1,
+      0
+    ],
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
