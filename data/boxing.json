@@ -1,17 +1,8 @@
 {
-  "updated_utc": "2026-12-07T08:06:56.888823+00:00",
+  "updated_utc": "2026-12-12T08:06:25.319927+00:00",
   "source": "https://openboxing.org/api",
   "coverage": "World-title boxing only",
   "upcoming": [
-    {
-      "date": "2026-12-11",
-      "boxer_a": "Tyson Fury",
-      "boxer_b": "Anthony Joshua",
-      "status": "SCHEDULED",
-      "winner": null,
-      "method": null,
-      "weight": "Heavyweight"
-    },
     {
       "date": "2026-12-12",
       "boxer_a": "Dmitry Bivol",
