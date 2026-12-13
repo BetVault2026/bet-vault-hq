@@ -88,5 +88,49 @@
     ],
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-12-liverpool-leeds-verdict",
+    "date": "2026-12-12",
+    "home": "Liverpool",
+    "away": "Leeds United",
+    "kind": "verdict",
+    "market": "both-teams-score",
+    "score": [
+      0,
+      0
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-12-man-city-chelsea-verdict",
+    "date": "2026-12-12",
+    "home": "Manchester City",
+    "away": "Chelsea",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      3,
+      3
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-13-arsenal-bournemouth-verdict",
+    "date": "2026-12-13",
+    "home": "Arsenal",
+    "away": "Bournemouth",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      4,
+      1
+    ],
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
