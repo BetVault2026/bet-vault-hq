@@ -132,5 +132,19 @@
     ],
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-13-crystal-palace-manchester-united-verdict",
+    "date": "2026-12-13",
+    "home": "Crystal Palace",
+    "away": "Manchester United",
+    "kind": "verdict",
+    "market": "both-teams-score",
+    "score": [
+      2,
+      1
+    ],
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
