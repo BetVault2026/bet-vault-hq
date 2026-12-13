@@ -1,17 +1,8 @@
 {
-  "updated_utc": "2026-12-12T08:06:25.319927+00:00",
+  "updated_utc": "2026-12-13T08:29:06.310806+00:00",
   "source": "https://openboxing.org/api",
   "coverage": "World-title boxing only",
   "upcoming": [
-    {
-      "date": "2026-12-12",
-      "boxer_a": "Dmitry Bivol",
-      "boxer_b": "Callum Smith",
-      "status": "SCHEDULED",
-      "winner": null,
-      "method": null,
-      "weight": "Light Heavyweight"
-    },
     {
       "date": "2026-12-13",
       "boxer_a": "Erislandy Lara",
@@ -85,6 +76,15 @@
       "weight": "Heavyweight"
     },
     {
+      "date": "2027-02-06",
+      "boxer_a": "Ryan Garcia",
+      "boxer_b": "Teofimo Lopez",
+      "status": "SCHEDULED",
+      "winner": null,
+      "method": null,
+      "weight": "Welterweight"
+    },
+    {
       "date": "2027-02-27",
       "boxer_a": "Jaron Ennis",
       "boxer_b": "Josh Kelly",
@@ -95,6 +95,33 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-12",
+      "boxer_a": "Dmitry Bivol",
+      "boxer_b": "Callum Smith",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "UD",
+      "weight": "Light Heavyweight"
+    },
+    {
+      "date": "2026-12-12",
+      "boxer_a": "Albert Ramirez",
+      "boxer_b": "Sharabutdin Ataev",
+      "status": "FINISHED",
+      "winner": "BOXER B",
+      "method": "TKO",
+      "weight": "Light Heavyweight"
+    },
+    {
+      "date": "2026-12-11",
+      "boxer_a": "Tyson Fury",
+      "boxer_b": "Anthony Joshua",
+      "status": "FINISHED",
+      "winner": "BOXER B",
+      "method": "MD",
+      "weight": "Heavyweight"
+    },
     {
       "date": "2026-12-05",
       "boxer_a": "David Benavidez",
@@ -337,33 +364,6 @@
       "winner": "BOXER A",
       "method": "TKO",
       "weight": "Light Flyweight"
-    },
-    {
-      "date": "2026-09-02",
-      "boxer_a": "Takeshi Ishii",
-      "boxer_b": "Wilfredo Mendez",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "KO",
-      "weight": "Minimumweight"
-    },
-    {
-      "date": "2026-08-29",
-      "boxer_a": "Filip Hrgovic",
-      "boxer_b": "Moses Itauma",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "TKO",
-      "weight": "Heavyweight"
-    },
-    {
-      "date": "2026-08-22",
-      "boxer_a": "Teofimo Lopez",
-      "boxer_b": "Rolando Romero",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "MD",
-      "weight": "Welterweight"
     }
   ],
   "champions": [
@@ -746,6 +746,16 @@
       "name": "David Benavidez",
       "weight": "Cruiserweight",
       "organisation": "WBC"
+    },
+    {
+      "name": "Anthony Joshua",
+      "weight": "Heavyweight",
+      "organisation": "WBA Super"
+    },
+    {
+      "name": "Sharabutdin Ataev",
+      "weight": "Light Heavyweight",
+      "organisation": "WBA Regular"
     }
   ]
 }
