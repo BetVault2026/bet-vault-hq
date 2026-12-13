@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-12 19:04",
+  "updated_utc": "2026-12-13 01:37",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -509,6 +509,14 @@
       "kickoff_uk": "26 Dec 17:30",
       "home": "Hull City",
       "away": "FC Liverpool",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-26T20:00:00+00:00",
+      "kickoff_uk": "26 Dec 20:00",
+      "home": "Newcastle United FC",
+      "away": "Manchester City",
       "score": null,
       "status": "Scheduled / in progress"
     }
