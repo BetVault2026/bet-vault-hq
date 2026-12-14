@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-13 19:05",
+  "updated_utc": "2026-12-14 01:31",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -351,16 +351,18 @@
       "kickoff_uk": "13 Dec 16:30",
       "home": "Coventry City",
       "away": "Aston Villa",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "0–6",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-13T19:00:00+00:00",
       "kickoff_uk": "13 Dec 19:00",
       "home": "Crystal Palace FC",
       "away": "Manchester United FC",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "2–1",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-14T20:00:00+00:00",
@@ -677,6 +679,24 @@
       "gd": 3
     },
     {
+      "team": "Aston Villa",
+      "played": 15,
+      "won": 5,
+      "drawn": 7,
+      "lost": 3,
+      "gf": 27,
+      "ga": 23,
+      "points": 22,
+      "form": [
+        "D",
+        "D",
+        "W",
+        "D",
+        "W"
+      ],
+      "gd": 4
+    },
+    {
       "team": "Newcastle United FC",
       "played": 15,
       "won": 6,
@@ -731,24 +751,6 @@
       "gd": 3
     },
     {
-      "team": "Aston Villa",
-      "played": 14,
-      "won": 4,
-      "drawn": 7,
-      "lost": 3,
-      "gf": 21,
-      "ga": 23,
-      "points": 19,
-      "form": [
-        "D",
-        "D",
-        "D",
-        "W",
-        "D"
-      ],
-      "gd": -2
-    },
-    {
       "team": "Everton FC",
       "played": 15,
       "won": 4,
@@ -786,21 +788,21 @@
     },
     {
       "team": "Coventry City",
-      "played": 14,
+      "played": 15,
       "won": 5,
       "drawn": 0,
-      "lost": 9,
+      "lost": 10,
       "gf": 16,
-      "ga": 27,
+      "ga": 33,
       "points": 15,
       "form": [
-        "L",
         "W",
         "L",
         "W",
+        "L",
         "L"
       ],
-      "gd": -11
+      "gd": -17
     },
     {
       "team": "Fulham FC",
@@ -858,39 +860,39 @@
     },
     {
       "team": "Manchester United FC",
-      "played": 14,
+      "played": 15,
       "won": 2,
       "drawn": 5,
-      "lost": 7,
-      "gf": 18,
-      "ga": 30,
+      "lost": 8,
+      "gf": 19,
+      "ga": 32,
       "points": 11,
       "form": [
-        "D",
         "L",
         "L",
         "L",
-        "W"
+        "W",
+        "L"
       ],
-      "gd": -12
+      "gd": -13
     },
     {
       "team": "Crystal Palace FC",
-      "played": 14,
-      "won": 2,
+      "played": 15,
+      "won": 3,
       "drawn": 2,
       "lost": 10,
-      "gf": 18,
-      "ga": 35,
-      "points": 8,
+      "gf": 20,
+      "ga": 36,
+      "points": 11,
       "form": [
         "L",
         "L",
         "L",
-        "L",
-        "D"
+        "D",
+        "W"
       ],
-      "gd": -17
+      "gd": -16
     }
   ],
   "season": 2026
