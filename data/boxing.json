@@ -1,26 +1,8 @@
 {
-  "updated_utc": "2026-12-13T08:29:06.310806+00:00",
+  "updated_utc": "2026-12-14T08:58:50.305701+00:00",
   "source": "https://openboxing.org/api",
   "coverage": "World-title boxing only",
   "upcoming": [
-    {
-      "date": "2026-12-13",
-      "boxer_a": "Erislandy Lara",
-      "boxer_b": "Tim Tszyu",
-      "status": "SCHEDULED",
-      "winner": null,
-      "method": null,
-      "weight": "Middleweight"
-    },
-    {
-      "date": "2026-12-13",
-      "boxer_a": "Elnur Samedov",
-      "boxer_b": "Liam Wilson",
-      "status": "SCHEDULED",
-      "winner": null,
-      "method": null,
-      "weight": "Super Featherweight"
-    },
     {
       "date": "2026-12-19",
       "boxer_a": "Anthony Cacace",
@@ -95,6 +77,24 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-13",
+      "boxer_a": "Erislandy Lara",
+      "boxer_b": "Tim Tszyu",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "KO",
+      "weight": "Middleweight"
+    },
+    {
+      "date": "2026-12-13",
+      "boxer_a": "Elnur Samedov",
+      "boxer_b": "Liam Wilson",
+      "status": "FINISHED",
+      "winner": "BOXER B",
+      "method": "TKO",
+      "weight": "Super Featherweight"
+    },
     {
       "date": "2026-12-12",
       "boxer_a": "Dmitry Bivol",
@@ -346,24 +346,6 @@
       "winner": "BOXER A",
       "method": "TKO",
       "weight": "Cruiserweight"
-    },
-    {
-      "date": "2026-09-12",
-      "boxer_a": "Ryan Garcia",
-      "boxer_b": "Conor Benn",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "TKO",
-      "weight": "Welterweight"
-    },
-    {
-      "date": "2026-09-02",
-      "boxer_a": "Daiya Kira",
-      "boxer_b": "Carlos Canizales",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "TKO",
-      "weight": "Light Flyweight"
     }
   ],
   "champions": [
@@ -668,11 +650,6 @@
       "organisation": "WBA Regular"
     },
     {
-      "name": "Elnur Samedov",
-      "weight": "Super Featherweight",
-      "organisation": "WBA Regular"
-    },
-    {
       "name": "Anthony Cacace",
       "weight": "Super Featherweight",
       "organisation": "WBA Super"
@@ -755,6 +732,11 @@
     {
       "name": "Sharabutdin Ataev",
       "weight": "Light Heavyweight",
+      "organisation": "WBA Regular"
+    },
+    {
+      "name": "Liam Wilson",
+      "weight": "Super Featherweight",
       "organisation": "WBA Regular"
     }
   ]
