@@ -1,6 +1,9 @@
 (() => {
   const script = document.currentScript;
   const {ga, clarityId, policy, clarityPage, bet} = script.dataset;
+  const canonical = document.querySelector("link[rel=canonical]");
+  const canonicalUrl = canonical ? new URL(canonical.href) : null;
+  const isProduction = canonicalUrl?.origin === location.origin;
   const key = "site-cookie-preferences-v1";
   const allowed = new Set(["membership_registration","membership_enquiry","course_completion","outbound_referral_click","outbound_link_click"]);
   let preference = null;
@@ -13,7 +16,7 @@
   } catch {}
 
   function send(event, category = "") {
-    if (!preference?.ga || !allowed.has(event)) return;
+    if (!isProduction || !preference?.ga || !allowed.has(event)) return;
     if (!["","academy","referral","external"].includes(category)) return;
     const payload = {event, category};
     if (ready) frame.contentWindow.postMessage(payload, location.origin);
@@ -21,24 +24,25 @@
   }
   window.siteAnalytics = {send};
 
+  window.addEventListener("message", (event) => {
+    if (event.origin !== location.origin || event.source !== frame?.contentWindow || event.data !== "site-analytics-ready") return;
+    ready = true;
+    for (const payload of queue) frame.contentWindow.postMessage(payload, location.origin);
+    queue = [];
+  });
+
   function enable() {
+    if (!isProduction) return;
     if (preference?.ga && !frame) {
-      const canonical = document.querySelector("link[rel=canonical]");
-      const path = canonical ? new URL(canonical.href).pathname : null;
+      const path = canonicalUrl.pathname;
       if (path) {
         frame = document.createElement("iframe");
         frame.hidden = true;
         frame.title = "Website statistics";
         frame.setAttribute("sandbox","allow-scripts allow-same-origin");
         frame.referrerPolicy = "no-referrer";
-        const data = JSON.stringify({id:ga, location:location.origin + path});
+        const data = JSON.stringify({id:ga, location:canonicalUrl.origin + path, title:document.title}).replace(/</g, "\\u003c");
         frame.srcdoc = '<!doctype html><html><head><meta name="referrer" content="no-referrer"><script type="application/json" id="analytics-settings">' + data + '</' + 'script><script src="/analytics-frame.js" defer></' + 'script></head><body></body></html>';
-        window.addEventListener("message", (event) => {
-          if (event.origin !== location.origin || event.source !== frame?.contentWindow || event.data !== "site-analytics-ready") return;
-          ready = true;
-          for (const payload of queue) frame.contentWindow.postMessage(payload, location.origin);
-          queue = [];
-        });
         document.body.append(frame);
       }
     }

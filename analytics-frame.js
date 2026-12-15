@@ -8,7 +8,7 @@
   gtag("consent","default",denied);
   gtag("consent","update",{...denied,analytics_storage:"granted"});
   gtag("js",new Date());
-  const page = {page_location:settings.location, page_referrer:"", page_title:""};
+  const page = {page_location:settings.location, page_referrer:"", page_title:settings.title || ""};
   gtag("config",settings.id,{...page,send_page_view:false,allow_google_signals:false,allow_ad_personalization_signals:false,cookie_expires:15552000});
   gtag("event","page_view",page);
   addEventListener("message", (event) => {
