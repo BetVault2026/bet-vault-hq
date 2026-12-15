@@ -146,5 +146,144 @@
     ],
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-15-bv02-prediction",
+    "date": "2026-12-15",
+    "home": "Barnsley",
+    "away": "MK Dons",
+    "kind": "prediction",
+    "market": "corners",
+    "threshold": 11,
+    "kickoff_uk": "19:45"
+  },
+  {
+    "id": "2026-12-15-bv01-prediction",
+    "date": "2026-12-15",
+    "home": "Manchester City",
+    "away": "Bradford City",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 4,
+    "kickoff_uk": "20:00"
+  },
+  {
+    "id": "2026-12-16-bv07-prediction",
+    "date": "2026-12-16",
+    "home": "Liverpool",
+    "away": "Bournemouth",
+    "kind": "prediction",
+    "market": "both-teams-score",
+    "kickoff_uk": "20:00"
+  },
+  {
+    "id": "2026-12-16-bv08-prediction",
+    "date": "2026-12-16",
+    "home": "Napoli",
+    "away": "Fiorentina",
+    "kind": "prediction",
+    "market": "corners",
+    "threshold": 8,
+    "kickoff_uk": "20:00"
+  },
+  {
+    "id": "2026-12-17-bv09-prediction",
+    "date": "2026-12-17",
+    "home": "Ajax",
+    "away": "Getafe",
+    "kind": "prediction",
+    "market": "corners",
+    "threshold": 9,
+    "kickoff_uk": "20:00"
+  },
+  {
+    "id": "2026-12-17-bv10-prediction",
+    "date": "2026-12-17",
+    "home": "Atalanta",
+    "away": "Mjällby",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "20:00"
+  },
+  {
+    "id": "2026-12-18-bv14-prediction",
+    "date": "2026-12-18",
+    "home": "Bayern Munich",
+    "away": "Werder Bremen",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 4,
+    "kickoff_uk": "19:30"
+  },
+  {
+    "id": "2026-12-18-bv16-prediction",
+    "date": "2026-12-18",
+    "home": "West Brom",
+    "away": "Sheffield United",
+    "kind": "prediction",
+    "market": "corners",
+    "threshold": 9,
+    "kickoff_uk": "20:00"
+  },
+  {
+    "id": "2026-12-19-bv18-prediction",
+    "date": "2026-12-19",
+    "home": "Brighton Women",
+    "away": "Chelsea Women",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "12:45"
+  },
+  {
+    "id": "2026-12-19-bv19-prediction",
+    "date": "2026-12-19",
+    "home": "Manchester City",
+    "away": "Hull City",
+    "kind": "prediction",
+    "market": "corners",
+    "threshold": 9,
+    "kickoff_uk": "15:00"
+  },
+  {
+    "id": "2026-12-20-bv22-prediction",
+    "date": "2026-12-20",
+    "home": "Brighton",
+    "away": "Ipswich Town",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "14:00"
+  },
+  {
+    "id": "2026-12-20-bv23-prediction",
+    "date": "2026-12-20",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "kind": "prediction",
+    "market": "corners",
+    "threshold": 9,
+    "kickoff_uk": "16:30"
+  },
+  {
+    "id": "2026-12-21-bv25-prediction",
+    "date": "2026-12-21",
+    "home": "Rio Ave",
+    "away": "Benfica",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "18:45"
+  },
+  {
+    "id": "2026-12-21-bv27-prediction",
+    "date": "2026-12-21",
+    "home": "Chelsea",
+    "away": "Aston Villa",
+    "kind": "prediction",
+    "market": "corners",
+    "threshold": 9,
+    "kickoff_uk": "20:00"
   }
 ]
