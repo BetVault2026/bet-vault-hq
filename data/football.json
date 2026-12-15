@@ -1,18 +1,9 @@
 {
-  "updated_utc": "2026-12-14 01:31",
+  "updated_utc": "2026-12-15 01:31",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
   "matches": [
-    {
-      "kickoff_utc": "2026-11-23T20:00:00+00:00",
-      "kickoff_uk": "23 Nov 20:00",
-      "home": "Brentford F.C.",
-      "away": "Everton FC",
-      "score": "4–0",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
     {
       "kickoff_utc": "2026-11-27T20:00:00+00:00",
       "kickoff_uk": "27 Nov 20:00",
