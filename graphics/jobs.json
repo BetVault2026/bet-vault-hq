@@ -285,5 +285,35 @@
     "market": "corners",
     "threshold": 9,
     "kickoff_uk": "20:00"
+  },
+  {
+    "id": "2026-12-14-juventus-monza-verdict",
+    "date": "2026-12-14",
+    "home": "Juventus",
+    "away": "Monza",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      1,
+      2
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-14-hull-tottenham-verdict",
+    "date": "2026-12-14",
+    "home": "Hull City",
+    "away": "Tottenham Hotspur",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      2,
+      0
+    ],
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
