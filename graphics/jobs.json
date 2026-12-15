@@ -315,5 +315,20 @@
     ],
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-15-man-city-bradford-verdict",
+    "date": "2026-12-15",
+    "home": "Manchester City",
+    "away": "Bradford City",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 4,
+    "score": [
+      5,
+      0
+    ],
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
