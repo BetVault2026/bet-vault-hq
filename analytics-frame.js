@@ -1,6 +1,8 @@
 (() => {
   if (parent === self) return;
-  const settings = JSON.parse(document.querySelector("#analytics-settings").textContent);
+  const data = window.frameElement?.dataset.analyticsSettings;
+  if (!data) return;
+  const settings = JSON.parse(data);
   const allowed = new Set(["membership_registration","membership_enquiry","course_completion","outbound_referral_click","outbound_link_click"]);
   window.dataLayer = [];
   function gtag() { dataLayer.push(arguments); }

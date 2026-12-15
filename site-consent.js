@@ -41,8 +41,8 @@
         frame.title = "Website statistics";
         frame.setAttribute("sandbox","allow-scripts allow-same-origin");
         frame.referrerPolicy = "no-referrer";
-        const data = JSON.stringify({id:ga, location:canonicalUrl.origin + path, title:document.title}).replace(/</g, "\\u003c");
-        frame.srcdoc = '<!doctype html><html><head><meta name="referrer" content="no-referrer"><script type="application/json" id="analytics-settings">' + data + '</' + 'script><script src="/analytics-frame.js" defer></' + 'script></head><body></body></html>';
+        frame.dataset.analyticsSettings = JSON.stringify({id:ga, location:canonicalUrl.origin + path, title:document.title});
+        frame.src = "/analytics-frame";
         document.body.append(frame);
       }
     }
