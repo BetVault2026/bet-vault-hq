@@ -330,5 +330,23 @@
     ],
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-15-barnsley-mk-dons-result",
+    "date": "2026-12-15",
+    "home": "Barnsley",
+    "away": "MK Dons",
+    "kind": "result",
+    "market": "corners",
+    "threshold": 11,
+    "score": [
+      1,
+      1
+    ],
+    "breakdown": [
+      7,
+      6
+    ],
+    "final_verified": true
   }
 ]
