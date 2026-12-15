@@ -79,6 +79,26 @@ def render(job):
             fit(im,f"{a}–{b}",(425,275,695,495),True,condensed=.77)
             fit(im,forecast,(170,915,910,969),False,condensed=.9)
             fit(im,"MISSED • "+actual,(155,980,925,1035),False,condensed=.9)
+    elif kind=="result":
+        score=job.get("score")
+        if not isinstance(score,list) or len(score)!=2 or any(type(n)!=int or n<0 or n>99 for n in score): raise ValueError("Invalid final score")
+        if job.get("final_verified") is not True: raise ValueError("Results require verified final score")
+        a,b=score
+        breakdown=job.get("breakdown")
+        if market not in ("goals","corners","cards") or not isinstance(breakdown,list) or len(breakdown)!=2 or any(type(n)!=int or not 0<=n<=100 for n in breakdown): raise ValueError("Invalid match statistic breakdown")
+        count=sum(breakdown)
+        im=Image.open(ROOT/"templates/missed.jpg").convert("RGB")
+        draw=ImageDraw.Draw(im)
+        draw.polygon([(98,116),(1025,116),(984,251),(55,251)],fill="#e6b840",outline="#ffe5a2",width=2)
+        fit(im,"FULL-TIME RESULT",(130,135,950,231),True,"#140d04",.76)
+        fit(im,day.strftime("%d %B %Y").upper(),(315,263,765,303),True,GOLD,.77)
+        fit(im,home,(59,325,399,416),False,condensed=.67)
+        fit(im,away,(714,325,1030,416),False,condensed=.67)
+        fit(im,f"{a}–{b}",(425,305,695,495),True,condensed=.77)
+        draw.polygon([(287,820),(828,820),(800,901),(257,901)],fill="#e6b840",outline="#ffe5a2",width=2)
+        fit(im,"MATCH STATISTICS",(300,832,780,889),True,"#140d04",.79)
+        fit(im,f"{count} {market} in total",(175,918,905,970),False,condensed=.9)
+        fit(im,f"{home} {breakdown[0]}  •  {away} {breakdown[1]}",(105,980,975,1035),False,condensed=.85)
     else: raise ValueError("Invalid kind")
     return im,key
 
