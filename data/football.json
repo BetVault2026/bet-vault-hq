@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-16 01:06",
+  "updated_utc": "2026-12-17 00:52",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -544,6 +544,62 @@
       "kickoff_uk": "29 Dec 20:15",
       "home": "Everton FC",
       "away": "Manchester City",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "kickoff_uk": "30 Dec 19:30",
+      "home": "Coventry City",
+      "away": "Brentford F.C.",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "kickoff_uk": "30 Dec 19:30",
+      "home": "Crystal Palace FC",
+      "away": "AFC Bournemouth",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "kickoff_uk": "30 Dec 19:30",
+      "home": "Fulham FC",
+      "away": "FC Arsenal",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "kickoff_uk": "30 Dec 19:30",
+      "home": "Manchester United FC",
+      "away": "Sunderland",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "kickoff_uk": "30 Dec 19:30",
+      "home": "Newcastle United FC",
+      "away": "Nottingham Forest",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-30T20:15:00+00:00",
+      "kickoff_uk": "30 Dec 20:15",
+      "home": "Aston Villa",
+      "away": "FC Liverpool",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2026-12-30T20:15:00+00:00",
+      "kickoff_uk": "30 Dec 20:15",
+      "home": "Ipswich Town",
+      "away": "Chelsea FC",
       "score": null,
       "status": "Scheduled / in progress"
     }
