@@ -3,7 +3,7 @@
   "coverage": "ATP and WTA singles; daily cached updates, not live scores",
   "usage": {
     "month": "2026-12",
-    "credits": 144
+    "credits": 152
   },
   "atp": {
     "upcoming": [],
@@ -1076,226 +1076,44 @@
         "country": "ARG"
       }
     ],
-    "updated_utc": "2026-12-17T11:53:32.141978+00:00",
-    "last_result_date": "2026-12-16",
+    "updated_utc": "2026-12-18T11:53:58.656183+00:00",
+    "last_result_date": "2026-12-17",
     "live_upcoming": [
       {
-        "match_id": "lt-233439",
+        "match_id": "lt-233765",
         "tournament": "Guanzate (Italy)",
-        "round": "ATP Challenger · R16",
-        "player1": "Stefano Travaglia",
-        "player2": "Oliver Bonding",
-        "player1_country": "ita",
-        "player2_country": "gbr",
-        "starts_at": "2026-12-17T12:40:00+00:00",
-        "match_date": "2026-12-17",
+        "round": "ATP Challenger · QF",
+        "player1": "Alejo Sanchez Quilez",
+        "player2": "Stefano Travaglia",
+        "player1_country": "esp",
+        "player2_country": "ita",
+        "starts_at": "2026-12-18T12:30:00+00:00",
+        "match_date": "2026-12-18",
         "status": "upcoming",
         "source": "Live Tennis API"
       },
       {
-        "match_id": "lt-233524",
+        "match_id": "lt-233766",
         "tournament": "Blumenau (Brazil) - Qualification",
-        "round": "ATP Challenger · R16",
+        "round": "ATP Challenger · QF",
         "player1": "Santiago De La Fuente",
-        "player2": "Gonzalo Villanueva",
-        "player1_country": "arg",
-        "player2_country": "arg",
-        "starts_at": "2026-12-17T14:00:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233523",
-        "tournament": "Blumenau (Brazil) - Qualification",
-        "round": "ATP Challenger · R16",
-        "player1": "Thiago Cigarran",
         "player2": "F. Fontes Damorim",
         "player1_country": "arg",
         "player2_country": "bra",
-        "starts_at": "2026-12-17T14:00:00+00:00",
-        "match_date": "2026-12-17",
+        "starts_at": "2026-12-18T14:00:00+00:00",
+        "match_date": "2026-12-18",
         "status": "upcoming",
         "source": "Live Tennis API"
       },
       {
-        "match_id": "lt-233229",
+        "match_id": "lt-233851",
         "tournament": "Blumenau (Brazil) - Qualification",
-        "round": "ATP Challenger · R16",
-        "player1": "Santiago Rodriguez Taverna",
-        "player2": "Federico Aguilar Cardozo",
-        "player1_country": "arg",
-        "player2_country": "uru",
-        "starts_at": "2026-12-17T14:00:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233228",
-        "tournament": "Blumenau (Brazil) - Qualification",
-        "round": "ATP Challenger · R16",
-        "player1": "Vladyslav Orlov",
-        "player2": "Nicolas Kicker",
-        "player1_country": "ukr",
-        "player2_country": "arg",
-        "starts_at": "2026-12-17T15:30:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233608",
-        "tournament": "Blumenau (Brazil) - Qualification",
-        "round": "ATP Challenger",
-        "player1": "Eduardo Ribeiro",
-        "player2": "Franco Ribero",
-        "player1_country": "bra",
-        "player2_country": "arg",
-        "starts_at": "2026-12-17T15:30:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233562",
-        "tournament": "Blumenau (Brazil) - Qualification",
-        "round": "ATP Challenger",
-        "player1": "Oriol Roca Batalla",
-        "player2": "Pedro Henrique Chabalgoity",
-        "player1_country": "esp",
-        "player2_country": "bra",
-        "starts_at": "2026-12-17T15:30:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233284",
-        "tournament": "La Paz 2 (Bolivia)",
-        "round": "ATP Challenger · R16",
-        "player1": "Mateus Alves",
-        "player2": "Benjamin Perez",
-        "player1_country": "bra",
-        "player2_country": "chi",
-        "starts_at": "2026-12-17T16:00:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233286",
-        "tournament": "La Paz 2 (Bolivia)",
-        "round": "ATP Challenger · R16",
-        "player1": "Valerio Aboian",
-        "player2": "Sergio Luis Hernandez Ramirez",
-        "player1_country": "arg",
-        "player2_country": "col",
-        "starts_at": "2026-12-17T16:00:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233196",
-        "tournament": "Blumenau (Brazil) - Qualification",
-        "round": "ATP Challenger · R16",
-        "player1": "Lorenzo Joaquin Rodriguez",
-        "player2": "Alvaro Guillen Meza",
-        "player1_country": "arg",
-        "player2_country": "ecu",
-        "starts_at": "2026-12-17T17:00:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233295",
-        "tournament": "La Paz 2 (Bolivia)",
-        "round": "ATP Challenger · R16",
-        "player1": "Alan Magadan",
-        "player2": "Adhithya Ganesan",
-        "player1_country": "mex",
-        "player2_country": "usa",
-        "starts_at": "2026-12-17T17:30:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233285",
-        "tournament": "La Paz 2 (Bolivia)",
-        "round": "ATP Challenger · R16",
-        "player1": "Alex Hernandez",
-        "player2": "Juan Sebastian Osorio",
-        "player1_country": "ven",
-        "player2_country": "col",
-        "starts_at": "2026-12-17T17:30:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233256",
-        "tournament": "Blumenau (Brazil) - Qualification",
-        "round": "ATP Challenger · R16",
+        "round": "ATP Challenger · QF",
         "player1": "Pedro Boscardin Dias",
-        "player2": "Gabriel Schenekenberg",
+        "player2": "Nicolas Kicker",
         "player1_country": "bra",
-        "player2_country": "bra",
-        "starts_at": "2026-12-17T21:30:00+00:00",
-        "match_date": "2026-12-17",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233391",
-        "tournament": "Nonthaburi 4",
-        "round": "ATP Challenger · QF",
-        "player1": "Marat Sharipov",
-        "player2": "Luca Castelnuovo",
-        "player1_country": "rus",
-        "player2_country": "sui",
-        "starts_at": "2026-12-18T04:00:00+00:00",
-        "match_date": "2026-12-18",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233381",
-        "tournament": "Nonthaburi 4",
-        "round": "ATP Challenger · QF",
-        "player1": "James Kent Trotter",
-        "player2": "Robert Strombachs",
-        "player1_country": "jpn",
-        "player2_country": "lat",
-        "starts_at": "2026-12-18T04:00:00+00:00",
-        "match_date": "2026-12-18",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233690",
-        "tournament": "Nonthaburi 4",
-        "round": "ATP Challenger",
-        "player1": "Hayato Matsuoka",
-        "player2": "Hiroki Moriya",
-        "player1_country": "jpn",
-        "player2_country": "jpn",
-        "starts_at": "2026-12-18T04:00:00+00:00",
-        "match_date": "2026-12-18",
-        "status": "upcoming",
-        "source": "Live Tennis API"
-      },
-      {
-        "match_id": "lt-233489",
-        "tournament": "Guanzate (Italy)",
-        "round": "ATP Challenger · QF",
-        "player1": "Svyatoslav Gulin",
-        "player2": "Buvaysar Gadamauri",
-        "player1_country": "rus",
-        "player2_country": "bel",
-        "starts_at": "2026-12-18T09:00:00+00:00",
+        "player2_country": "arg",
+        "starts_at": "2026-12-18T15:30:00+00:00",
         "match_date": "2026-12-18",
         "status": "upcoming",
         "source": "Live Tennis API"
@@ -1308,31 +1126,412 @@
         "player2": "Bruno Fernandez",
         "player1_country": "arg",
         "player2_country": "bra",
-        "starts_at": "2026-12-18T15:00:00+00:00",
+        "starts_at": "2026-12-18T16:00:00+00:00",
+        "match_date": "2026-12-18",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-233784",
+        "tournament": "La Paz 2 (Bolivia)",
+        "round": "ATP Challenger · QF",
+        "player1": "Alex Hernandez",
+        "player2": "Alan Magadan",
+        "player1_country": "ven",
+        "player2_country": "mex",
+        "starts_at": "2026-12-18T16:00:00+00:00",
+        "match_date": "2026-12-18",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-233783",
+        "tournament": "Blumenau (Brazil) - Qualification",
+        "round": "ATP Challenger · QF",
+        "player1": "Santiago Rodriguez Taverna",
+        "player2": "Alvaro Guillen Meza",
+        "player1_country": "arg",
+        "player2_country": "ecu",
+        "starts_at": "2026-12-18T16:00:00+00:00",
+        "match_date": "2026-12-18",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-233767",
+        "tournament": "Blumenau (Brazil) - Qualification",
+        "round": "ATP Challenger · QF",
+        "player1": "Eduardo Ribeiro",
+        "player2": "Oriol Roca Batalla",
+        "player1_country": "bra",
+        "player2_country": "esp",
+        "starts_at": "2026-12-18T17:00:00+00:00",
+        "match_date": "2026-12-18",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-233785",
+        "tournament": "La Paz 2 (Bolivia)",
+        "round": "ATP Challenger · QF",
+        "player1": "Mateus Alves",
+        "player2": "Sergio Luis Hernandez Ramirez",
+        "player1_country": "bra",
+        "player2_country": "col",
+        "starts_at": "2026-12-18T17:30:00+00:00",
         "match_date": "2026-12-18",
         "status": "upcoming",
         "source": "Live Tennis API"
       },
       {
         "match_id": "lt-233563",
-        "tournament": "La Paz 2 (Bolivia) - Qualification",
-        "round": "ATP Challenger",
+        "tournament": "La Paz 2 (Bolivia)",
+        "round": "ATP Challenger · QF",
         "player1": "Juan Pablo Ficovich",
         "player2": "Luis Carlos Alvarez Valdes",
         "player1_country": "arg",
         "player2_country": "mex",
-        "starts_at": "2026-12-18T15:00:00+00:00",
+        "starts_at": "2026-12-18T18:00:00+00:00",
         "match_date": "2026-12-18",
         "status": "upcoming",
         "source": "Live Tennis API"
       }
     ],
     "live_fixture_day": "2026-11-26",
-    "live_fixture_updated_utc": "2026-12-17T11:53:34.373845+00:00",
+    "live_fixture_updated_utc": "2026-12-18T11:54:00.517365+00:00",
     "rankings_updated_utc": "2026-12-14T12:59:53.257586+00:00"
   },
   "wta": {
     "upcoming": [
+      {
+        "match_id": "187605",
+        "tournament_id": "504-2026",
+        "tournament": "Open BLS de Limoges",
+        "season": 2026,
+        "surface": "hard",
+        "indoor": true,
+        "starts_at": "2026-12-18T12:00:00.000Z",
+        "match_date": "2026-12-18",
+        "draw": "main",
+        "round": "Quarterfinal",
+        "round_order": 20,
+        "court": "Centre",
+        "player1_id": "3705",
+        "player1": "Joanna Garland",
+        "player1_country": "TPE",
+        "seed1": null,
+        "player2_id": "3286",
+        "player2": "Jessika Ponchet",
+        "player2_country": "FRA",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-18T11:05:44.867Z",
+        "win_prob": {
+          "player1": 0.63,
+          "player2": 0.37,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "2-0": 0.427,
+            "0-2": 0.229,
+            "2-1": 0.203,
+            "1-2": 0.141
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.737,
+            "-1.5": 0.668,
+            "1.5": 0.587,
+            "3.5": 0.495
+          },
+          "total_games": {
+            "expected": 21.7,
+            "over": {
+              "19.5": 0.558,
+              "20.5": 0.491
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "187611",
+        "tournament_id": "504-2026",
+        "tournament": "Open BLS de Limoges",
+        "season": 2026,
+        "surface": "hard",
+        "indoor": true,
+        "starts_at": "2026-12-18T13:00:00.000Z",
+        "match_date": "2026-12-18",
+        "draw": "main",
+        "round": "Quarterfinal",
+        "round_order": 20,
+        "court": "Centre",
+        "player1_id": "707",
+        "player1": "Zhang Shuai",
+        "player1_country": "CHN",
+        "seed1": null,
+        "player2_id": "12171",
+        "player2": "Jenny Lim",
+        "player2_country": "FRA",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-18T11:05:44.867Z",
+        "win_prob": {
+          "player1": 0.517,
+          "player2": 0.483,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "2-0": 0.336,
+            "0-2": 0.31,
+            "2-1": 0.181,
+            "1-2": 0.173
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.641,
+            "-1.5": 0.559,
+            "1.5": 0.474,
+            "3.5": 0.389
+          },
+          "total_games": {
+            "expected": 21.9,
+            "over": {
+              "20.5": 0.506,
+              "21.5": 0.453
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "187612",
+        "tournament_id": "504-2026",
+        "tournament": "Open BLS de Limoges",
+        "season": 2026,
+        "surface": "hard",
+        "indoor": true,
+        "starts_at": "2026-12-18T14:30:00.000Z",
+        "match_date": "2026-12-18",
+        "draw": "main",
+        "round": "Quarterfinal",
+        "round_order": 20,
+        "court": "Centre",
+        "player1_id": "3182",
+        "player1": "Ekaterina Alexandrova",
+        "player1_country": "RUS",
+        "seed1": null,
+        "player2_id": "5161",
+        "player2": "Alice Tubello",
+        "player2_country": "FRA",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-18T11:05:44.867Z",
+        "win_prob": {
+          "player1": 0.767,
+          "player2": 0.233,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "2-0": 0.555,
+            "2-1": 0.212,
+            "0-2": 0.138,
+            "1-2": 0.095
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.843,
+            "-1.5": 0.796,
+            "1.5": 0.73,
+            "3.5": 0.642
+          },
+          "total_games": {
+            "expected": 21,
+            "over": {
+              "18.5": 0.575,
+              "19.5": 0.497
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      }
+    ],
+    "results": [
+      {
+        "match_id": "187615",
+        "tournament_id": "504-2026",
+        "tournament": "Open BLS de Limoges",
+        "season": 2026,
+        "surface": "hard",
+        "indoor": true,
+        "starts_at": "2026-12-17T16:55:00.000Z",
+        "match_date": "2026-12-17",
+        "draw": "main",
+        "round": "Round 2",
+        "round_order": 12,
+        "court": "Centre",
+        "player1_id": "5161",
+        "player1": "Alice Tubello",
+        "player1_country": "FRA",
+        "seed1": null,
+        "player2_id": "2929",
+        "player2": "Sara Sorribes Tormo",
+        "player2_country": "ESP",
+        "seed2": null,
+        "winner_id": "5161",
+        "status": "final",
+        "outcome": "completed",
+        "score": "6-3 6-1",
+        "sets1": 2,
+        "sets2": 0,
+        "games1": 12,
+        "games2": 4,
+        "updated_at": "2026-12-18T11:05:44.867Z",
+        "sets": [
+          {
+            "set_no": 1,
+            "games1": 6,
+            "games2": 3,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          },
+          {
+            "set_no": 2,
+            "games1": 6,
+            "games2": 1,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          }
+        ]
+      },
+      {
+        "match_id": "187613",
+        "tournament_id": "504-2026",
+        "tournament": "Open BLS de Limoges",
+        "season": 2026,
+        "surface": "hard",
+        "indoor": true,
+        "starts_at": "2026-12-17T15:35:00.000Z",
+        "match_date": "2026-12-17",
+        "draw": "main",
+        "round": "Round 2",
+        "round_order": 12,
+        "court": "Centre",
+        "player1_id": "3182",
+        "player1": "Ekaterina Alexandrova",
+        "player1_country": "RUS",
+        "seed1": 1,
+        "player2_id": "13219",
+        "player2": "Mia Ristic",
+        "player2_country": "SRB",
+        "seed2": null,
+        "winner_id": "3182",
+        "status": "final",
+        "outcome": "completed",
+        "score": "7-5 6-2",
+        "sets1": 2,
+        "sets2": 0,
+        "games1": 13,
+        "games2": 7,
+        "updated_at": "2026-12-18T11:05:44.867Z",
+        "sets": [
+          {
+            "set_no": 1,
+            "games1": 7,
+            "games2": 5,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          },
+          {
+            "set_no": 2,
+            "games1": 6,
+            "games2": 2,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          }
+        ]
+      },
+      {
+        "match_id": "187607",
+        "tournament_id": "504-2026",
+        "tournament": "Open BLS de Limoges",
+        "season": 2026,
+        "surface": "hard",
+        "indoor": true,
+        "starts_at": "2026-12-17T13:50:00.000Z",
+        "match_date": "2026-12-17",
+        "draw": "main",
+        "round": "Round 2",
+        "round_order": 12,
+        "court": "Centre",
+        "player1_id": "3286",
+        "player1": "Jessika Ponchet",
+        "player1_country": "FRA",
+        "seed1": null,
+        "player2_id": "2506",
+        "player2": "Anna-Lena Friedsam",
+        "player2_country": "GER",
+        "seed2": null,
+        "winner_id": "3286",
+        "status": "final",
+        "outcome": "completed",
+        "score": "6-3 6-4",
+        "sets1": 2,
+        "sets2": 0,
+        "games1": 12,
+        "games2": 7,
+        "updated_at": "2026-12-18T11:05:44.867Z",
+        "sets": [
+          {
+            "set_no": 1,
+            "games1": 6,
+            "games2": 3,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          },
+          {
+            "set_no": 2,
+            "games1": 6,
+            "games2": 4,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          }
+        ]
+      },
       {
         "match_id": "187606",
         "tournament_id": "504-2026",
@@ -1354,319 +1553,132 @@
         "player2": "Jenny Lim",
         "player2_country": "FRA",
         "seed2": null,
-        "winner_id": null,
-        "status": "scheduled",
-        "outcome": null,
-        "score": null,
-        "sets1": null,
-        "sets2": null,
-        "games1": null,
-        "games2": null,
-        "updated_at": "2026-12-17T11:05:44.831Z",
-        "win_prob": {
-          "player1": 0.521,
-          "player2": 0.479,
-          "model": "glicko-wta-pregame",
-          "version": 3
-        },
-        "sets_and_games": {
-          "set_scores": {
-            "2-0": 0.339,
-            "0-2": 0.307,
-            "2-1": 0.182,
-            "1-2": 0.172
+        "winner_id": "12171",
+        "status": "final",
+        "outcome": "completed",
+        "score": "6-1 6-1",
+        "sets1": 0,
+        "sets2": 2,
+        "games1": 2,
+        "games2": 12,
+        "updated_at": "2026-12-18T11:05:44.867Z",
+        "sets": [
+          {
+            "set_no": 1,
+            "games1": 1,
+            "games2": 6,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 2
           },
-          "player1_games_margin_over": {
-            "-3.5": 0.644,
-            "-1.5": 0.563,
-            "1.5": 0.478,
-            "3.5": 0.393
-          },
-          "total_games": {
-            "expected": 21.9,
-            "over": {
-              "20.5": 0.506,
-              "21.5": 0.453
-            }
-          },
-          "model": "tennis-sets",
-          "version": 1
-        }
+          {
+            "set_no": 2,
+            "games1": 1,
+            "games2": 6,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 2
+          }
+        ]
       },
       {
-        "match_id": "187607",
+        "match_id": "187614",
         "tournament_id": "504-2026",
         "tournament": "Open BLS de Limoges",
         "season": 2026,
         "surface": "hard",
         "indoor": true,
-        "starts_at": "2026-12-17T14:00:00.000Z",
+        "starts_at": "2026-12-17T11:00:00.000Z",
         "match_date": "2026-12-17",
         "draw": "main",
         "round": "Round 2",
         "round_order": 12,
         "court": "Centre",
-        "player1_id": "3286",
-        "player1": "Jessika Ponchet",
-        "player1_country": "FRA",
-        "seed1": null,
-        "player2_id": "2506",
-        "player2": "Anna-Lena Friedsam",
-        "player2_country": "GER",
+        "player1_id": "707",
+        "player1": "Zhang Shuai",
+        "player1_country": "CHN",
+        "seed1": 4,
+        "player2_id": "17702",
+        "player2": "Vendula Valdmannova",
+        "player2_country": "CZE",
         "seed2": null,
-        "winner_id": null,
-        "status": "scheduled",
-        "outcome": null,
-        "score": null,
-        "sets1": null,
-        "sets2": null,
-        "games1": null,
-        "games2": null,
-        "updated_at": "2026-12-17T11:05:44.831Z",
-        "win_prob": {
-          "player1": 0.496,
-          "player2": 0.504,
-          "model": "glicko-wta-pregame",
-          "version": 3
-        },
-        "sets_and_games": {
-          "set_scores": {
-            "0-2": 0.326,
-            "2-0": 0.32,
-            "1-2": 0.178,
-            "2-1": 0.176
+        "winner_id": "707",
+        "status": "final",
+        "outcome": "completed",
+        "score": "6-2 6-4",
+        "sets1": 2,
+        "sets2": 0,
+        "games1": 12,
+        "games2": 6,
+        "updated_at": "2026-12-18T11:05:44.867Z",
+        "sets": [
+          {
+            "set_no": 1,
+            "games1": 6,
+            "games2": 2,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
           },
-          "player1_games_margin_over": {
-            "-3.5": 0.623,
-            "-1.5": 0.538,
-            "1.5": 0.454,
-            "3.5": 0.37
-          },
-          "total_games": {
-            "expected": 21.9,
-            "over": {
-              "20.5": 0.506,
-              "21.5": 0.454
-            }
-          },
-          "model": "tennis-sets",
-          "version": 1
-        }
+          {
+            "set_no": 2,
+            "games1": 6,
+            "games2": 4,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          }
+        ]
       },
       {
-        "match_id": "187613",
+        "match_id": "187608",
         "tournament_id": "504-2026",
         "tournament": "Open BLS de Limoges",
         "season": 2026,
         "surface": "hard",
         "indoor": true,
-        "starts_at": "2026-12-17T15:30:00.000Z",
+        "starts_at": "2026-12-17T09:05:00.000Z",
         "match_date": "2026-12-17",
         "draw": "main",
         "round": "Round 2",
         "round_order": 12,
         "court": "Centre",
-        "player1_id": "3182",
-        "player1": "Ekaterina Alexandrova",
-        "player1_country": "RUS",
-        "seed1": null,
-        "player2_id": "13219",
-        "player2": "Mia Ristic",
-        "player2_country": "SER",
-        "seed2": null,
-        "winner_id": null,
-        "status": "scheduled",
-        "outcome": null,
-        "score": null,
-        "sets1": null,
-        "sets2": null,
-        "games1": null,
-        "games2": null,
-        "updated_at": "2026-12-17T11:05:44.831Z",
-        "win_prob": {
-          "player1": 0.845,
-          "player2": 0.155,
-          "model": "glicko-wta-pregame",
-          "version": 3
-        },
-        "sets_and_games": {
-          "set_scores": {
-            "2-0": 0.643,
-            "2-1": 0.202,
-            "0-2": 0.09,
-            "1-2": 0.065
-          },
-          "player1_games_margin_over": {
-            "-3.5": 0.9,
-            "-1.5": 0.867,
-            "1.5": 0.816,
-            "3.5": 0.74
-          },
-          "total_games": {
-            "expected": 20.2,
-            "over": {
-              "18.5": 0.506,
-              "19.5": 0.43
-            }
-          },
-          "model": "tennis-sets",
-          "version": 1
-        }
-      },
-      {
-        "match_id": "187615",
-        "tournament_id": "504-2026",
-        "tournament": "Open BLS de Limoges",
-        "season": 2026,
-        "surface": "hard",
-        "indoor": true,
-        "starts_at": "2026-12-17T17:00:00.000Z",
-        "match_date": "2026-12-17",
-        "draw": "main",
-        "round": "Round 2",
-        "round_order": 12,
-        "court": "Centre",
-        "player1_id": "5161",
-        "player1": "Alice Tubello",
-        "player1_country": "FRA",
-        "seed1": null,
-        "player2_id": "2929",
-        "player2": "Sara Sorribes Tormo",
-        "player2_country": "ESP",
-        "seed2": null,
-        "winner_id": null,
-        "status": "scheduled",
-        "outcome": null,
-        "score": null,
-        "sets1": null,
-        "sets2": null,
-        "games1": null,
-        "games2": null,
-        "updated_at": "2026-12-17T11:05:44.831Z",
-        "win_prob": {
-          "player1": 0.532,
-          "player2": 0.468,
-          "model": "glicko-wta-pregame",
-          "version": 3
-        },
-        "sets_and_games": {
-          "set_scores": {
-            "2-0": 0.347,
-            "0-2": 0.299,
-            "2-1": 0.185,
-            "1-2": 0.169
-          },
-          "player1_games_margin_over": {
-            "-3.5": 0.654,
-            "-1.5": 0.573,
-            "1.5": 0.489,
-            "3.5": 0.402
-          },
-          "total_games": {
-            "expected": 21.9,
-            "over": {
-              "20.5": 0.505,
-              "21.5": 0.453
-            }
-          },
-          "model": "tennis-sets",
-          "version": 1
-        }
-      },
-      {
-        "match_id": "187604",
-        "tournament_id": "504-2026",
-        "tournament": "Open BLS de Limoges",
-        "season": 2026,
-        "surface": "hard",
-        "indoor": true,
-        "starts_at": "2026-12-18T05:00:00.000Z",
-        "match_date": "2026-12-18",
-        "draw": "main",
-        "round": "Quarterfinal",
-        "round_order": 20,
-        "court": "",
-        "player1_id": "8411",
-        "player1": "Lisa Pigato",
-        "player1_country": "ITA",
-        "seed1": null,
-        "player2_id": "2910",
-        "player2": "Greet Minnen",
-        "player2_country": "BEL",
-        "seed2": null,
-        "winner_id": null,
-        "status": "scheduled",
-        "outcome": null,
-        "score": null,
-        "sets1": null,
-        "sets2": null,
-        "games1": null,
-        "games2": null,
-        "updated_at": "2026-12-17T11:05:44.831Z",
-        "win_prob": {
-          "player1": 0.312,
-          "player2": 0.688,
-          "model": "glicko-wta-pregame",
-          "version": 3
-        },
-        "sets_and_games": {
-          "set_scores": {
-            "0-2": 0.478,
-            "1-2": 0.21,
-            "2-0": 0.19,
-            "2-1": 0.122
-          },
-          "player1_games_margin_over": {
-            "-3.5": 0.445,
-            "-1.5": 0.353,
-            "1.5": 0.277,
-            "3.5": 0.217
-          },
-          "total_games": {
-            "expected": 21.5,
-            "over": {
-              "19.5": 0.539,
-              "20.5": 0.473
-            }
-          },
-          "model": "tennis-sets",
-          "version": 1
-        }
-      },
-      {
-        "match_id": "187605",
-        "tournament_id": "504-2026",
-        "tournament": "Open BLS de Limoges",
-        "season": 2026,
-        "surface": "hard",
-        "indoor": true,
-        "starts_at": "2026-12-18T05:00:00.000Z",
-        "match_date": "2026-12-18",
-        "draw": "main",
-        "round": "Quarterfinal",
-        "round_order": 20,
-        "court": "",
         "player1_id": "3705",
         "player1": "Joanna Garland",
-        "player1_country": "TPO",
-        "seed1": null,
-        "player2_id": "-4",
-        "player2": "TBD",
-        "player2_country": null,
+        "player1_country": "TPE",
+        "seed1": 8,
+        "player2_id": "2282",
+        "player2": "Ekaterine Gorgodze",
+        "player2_country": "GEO",
         "seed2": null,
-        "winner_id": null,
-        "status": "scheduled",
-        "outcome": null,
-        "score": null,
-        "sets1": null,
-        "sets2": null,
-        "games1": null,
-        "games2": null,
-        "updated_at": "2026-12-17T11:05:44.831Z",
-        "win_prob": null
-      }
-    ],
-    "results": [
+        "winner_id": "3705",
+        "status": "final",
+        "outcome": "completed",
+        "score": "6-3 7-5",
+        "sets1": 2,
+        "sets2": 0,
+        "games1": 13,
+        "games2": 8,
+        "updated_at": "2026-12-18T11:05:44.867Z",
+        "sets": [
+          {
+            "set_no": 1,
+            "games1": 6,
+            "games2": 3,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          },
+          {
+            "set_no": 2,
+            "games1": 7,
+            "games2": 5,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          }
+        ]
+      },
       {
         "match_id": "187609",
         "tournament_id": "504-2026",
@@ -5420,302 +5432,6 @@
             "winner": 1
           }
         ]
-      },
-      {
-        "match_id": "186862",
-        "tournament_id": "801-2026",
-        "tournament": "Open Angers Loire Trélazé",
-        "season": 2026,
-        "surface": "hard",
-        "indoor": true,
-        "starts_at": "2026-11-30T16:30:00.000Z",
-        "match_date": "2026-11-30",
-        "draw": "main",
-        "round": "Round 1",
-        "round_order": 11,
-        "court": "Central",
-        "player1_id": "18680",
-        "player1": "Darya Khamutsianskaya",
-        "player1_country": "BLR",
-        "seed1": null,
-        "player2_id": "3286",
-        "player2": "Jessika Ponchet",
-        "player2_country": "FRA",
-        "seed2": null,
-        "winner_id": "3286",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-2 6-3",
-        "sets1": 0,
-        "sets2": 2,
-        "games1": 5,
-        "games2": 12,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 2,
-            "games2": 6,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          },
-          {
-            "set_no": 2,
-            "games1": 3,
-            "games2": 6,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          }
-        ]
-      },
-      {
-        "match_id": "186904",
-        "tournament_id": "1038-2026",
-        "tournament": "Quito Open",
-        "season": 2026,
-        "surface": "clay",
-        "indoor": false,
-        "starts_at": "2026-11-30T16:10:00.000Z",
-        "match_date": "2026-11-30",
-        "draw": "main",
-        "round": "Round 1",
-        "round_order": 11,
-        "court": "Court 1",
-        "player1_id": "4926",
-        "player1": "Zhibek Kulambayeva",
-        "player1_country": "KAZ",
-        "seed1": null,
-        "player2_id": "4458",
-        "player2": "Martina Colmegna",
-        "player2_country": "ITA",
-        "seed2": null,
-        "winner_id": "4926",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-1 6-7(3) 7-5",
-        "sets1": 2,
-        "sets2": 1,
-        "games1": 19,
-        "games2": 13,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 6,
-            "games2": 1,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          },
-          {
-            "set_no": 2,
-            "games1": 6,
-            "games2": 7,
-            "tiebreak1": 3,
-            "tiebreak2": 7,
-            "winner": 2
-          },
-          {
-            "set_no": 3,
-            "games1": 7,
-            "games2": 5,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          }
-        ]
-      },
-      {
-        "match_id": "186896",
-        "tournament_id": "1038-2026",
-        "tournament": "Quito Open",
-        "season": 2026,
-        "surface": "clay",
-        "indoor": false,
-        "starts_at": "2026-11-30T16:05:00.000Z",
-        "match_date": "2026-11-30",
-        "draw": "main",
-        "round": "Round 1",
-        "round_order": 11,
-        "court": "Center Court",
-        "player1_id": "16685",
-        "player1": "Lea Ma",
-        "player1_country": "USA",
-        "seed1": null,
-        "player2_id": "1095",
-        "player2": "Polona Hercog",
-        "player2_country": "SLO",
-        "seed2": 5,
-        "winner_id": "1095",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-3 6-2",
-        "sets1": 0,
-        "sets2": 2,
-        "games1": 5,
-        "games2": 12,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 3,
-            "games2": 6,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          },
-          {
-            "set_no": 2,
-            "games1": 2,
-            "games2": 6,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          }
-        ]
-      },
-      {
-        "match_id": "187621",
-        "tournament_id": "1038-2026",
-        "tournament": "Quito Open",
-        "season": 2026,
-        "surface": "clay",
-        "indoor": false,
-        "starts_at": "2026-11-30T15:10:00.000Z",
-        "match_date": "2026-11-30",
-        "draw": "qualifying",
-        "round": "Qualifying Final",
-        "round_order": 4,
-        "court": "Court 2",
-        "player1_id": "4484",
-        "player1": "Alexandra Osborne",
-        "player1_country": "AUS",
-        "seed1": null,
-        "player2_id": "19528",
-        "player2": "Ana Isabel Martin Morales",
-        "player2_country": "ECU",
-        "seed2": null,
-        "winner_id": "4484",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-0 6-1",
-        "sets1": 2,
-        "sets2": 0,
-        "games1": 12,
-        "games2": 1,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 6,
-            "games2": 0,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          },
-          {
-            "set_no": 2,
-            "games1": 6,
-            "games2": 1,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          }
-        ]
-      },
-      {
-        "match_id": "187619",
-        "tournament_id": "1038-2026",
-        "tournament": "Quito Open",
-        "season": 2026,
-        "surface": "clay",
-        "indoor": false,
-        "starts_at": "2026-11-30T15:05:00.000Z",
-        "match_date": "2026-11-30",
-        "draw": "qualifying",
-        "round": "Qualifying Final",
-        "round_order": 4,
-        "court": "Court 1",
-        "player1_id": "11971",
-        "player1": "Fernanda Labrana",
-        "player1_country": "CHI",
-        "seed1": null,
-        "player2_id": "19526",
-        "player2": "Rafaella Bernal",
-        "player2_country": "ECU",
-        "seed2": null,
-        "winner_id": "11971",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-1 6-0",
-        "sets1": 2,
-        "sets2": 0,
-        "games1": 12,
-        "games2": 1,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 6,
-            "games2": 1,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          },
-          {
-            "set_no": 2,
-            "games1": 6,
-            "games2": 0,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          }
-        ]
-      },
-      {
-        "match_id": "187620",
-        "tournament_id": "1038-2026",
-        "tournament": "Quito Open",
-        "season": 2026,
-        "surface": "clay",
-        "indoor": false,
-        "starts_at": "2026-11-30T15:05:00.000Z",
-        "match_date": "2026-11-30",
-        "draw": "qualifying",
-        "round": "Qualifying Final",
-        "round_order": 4,
-        "court": "Center Court",
-        "player1_id": "19071",
-        "player1": "Marie Vogt",
-        "player1_country": "GER",
-        "seed1": null,
-        "player2_id": "17652",
-        "player2": "Tania Varela",
-        "player2_country": "ECU",
-        "seed2": null,
-        "winner_id": "19071",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-0 6-1",
-        "sets1": 2,
-        "sets2": 0,
-        "games1": 12,
-        "games2": 1,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 6,
-            "games2": 0,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          },
-          {
-            "set_no": 2,
-            "games1": 6,
-            "games2": 1,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          }
-        ]
       }
     ],
     "rankings": [
@@ -5880,17 +5596,17 @@
         "country": "SUI"
       }
     ],
-    "updated_utc": "2026-12-17T11:53:32.141978+00:00",
-    "last_result_date": "2026-12-16",
+    "updated_utc": "2026-12-18T11:53:58.656183+00:00",
+    "last_result_date": "2026-12-17",
     "rankings_updated_utc": "2026-12-14T12:59:53.257586+00:00",
     "live_upcoming": [],
     "live_fixture_updated_utc": "2026-11-26T05:45:52.615049+00:00"
   },
-  "updated_utc": "2026-12-17T11:53:32.141978+00:00",
-  "last_refresh_day": "2026-12-17",
+  "updated_utc": "2026-12-18T11:53:58.656183+00:00",
+  "last_refresh_day": "2026-12-18",
   "ranking_attempt_week": "2026-48",
   "live_budget": {
-    "day": "2026-12-17",
+    "day": "2026-12-18",
     "daily_reserved": 6,
     "month": "2026-12",
     "history_reserved": 0
