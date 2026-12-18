@@ -394,5 +394,36 @@
     "actual": 14,
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-17-ajax-getafe-verdict",
+    "date": "2026-12-17",
+    "home": "Ajax",
+    "away": "Getafe",
+    "kind": "verdict",
+    "market": "corners",
+    "threshold": 9,
+    "score": [
+      1,
+      2
+    ],
+    "actual": 8,
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-17-atalanta-mjallby-verdict",
+    "date": "2026-12-17",
+    "home": "Atalanta",
+    "away": "Mjällby",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      4,
+      0
+    ],
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
