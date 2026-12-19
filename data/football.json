@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19 00:50",
+  "updated_utc": "2026-12-19 12:40",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -599,6 +599,14 @@
       "kickoff_uk": "01 Jan 20:00",
       "home": "Leeds United",
       "away": "Everton FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-02T12:30:00+00:00",
+      "kickoff_uk": "02 Jan 12:30",
+      "home": "Brighton & Hove Albion",
+      "away": "Manchester United FC",
       "score": null,
       "status": "Scheduled / in progress"
     }
