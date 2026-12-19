@@ -425,5 +425,36 @@
     ],
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-19-brighton-women-chelsea-women-verdict",
+    "date": "2026-12-19",
+    "home": "Brighton Women",
+    "away": "Chelsea Women",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      1,
+      2
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-19-man-city-hull-city-verdict",
+    "date": "2026-12-19",
+    "home": "Manchester City",
+    "away": "Hull City",
+    "kind": "verdict",
+    "market": "corners",
+    "threshold": 9,
+    "score": [
+      2,
+      1
+    ],
+    "actual": 9,
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
