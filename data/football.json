@@ -1,36 +1,9 @@
 {
-  "updated_utc": "2026-12-19 12:40",
+  "updated_utc": "2026-12-19 18:34",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
   "matches": [
-    {
-      "kickoff_utc": "2026-11-28T15:00:00+00:00",
-      "kickoff_uk": "28 Nov 15:00",
-      "home": "Leeds United",
-      "away": "Coventry City",
-      "score": "3–0",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-11-28T15:00:00+00:00",
-      "kickoff_uk": "28 Nov 15:00",
-      "home": "Manchester United FC",
-      "away": "Brentford F.C.",
-      "score": "0–4",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-11-28T17:30:00+00:00",
-      "kickoff_uk": "28 Nov 17:30",
-      "home": "Ipswich Town",
-      "away": "Aston Villa",
-      "score": "2–2",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
     {
       "kickoff_utc": "2026-11-29T12:00:00+00:00",
       "kickoff_uk": "29 Nov 12:00",
@@ -607,6 +580,54 @@
       "kickoff_uk": "02 Jan 12:30",
       "home": "Brighton & Hove Albion",
       "away": "Manchester United FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-02T15:00:00+00:00",
+      "kickoff_uk": "02 Jan 15:00",
+      "home": "FC Arsenal",
+      "away": "Ipswich Town",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-02T15:00:00+00:00",
+      "kickoff_uk": "02 Jan 15:00",
+      "home": "Brentford F.C.",
+      "away": "Crystal Palace FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-02T15:00:00+00:00",
+      "kickoff_uk": "02 Jan 15:00",
+      "home": "FC Liverpool",
+      "away": "Coventry City",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-02T15:00:00+00:00",
+      "kickoff_uk": "02 Jan 15:00",
+      "home": "Nottingham Forest",
+      "away": "Fulham FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-02T15:00:00+00:00",
+      "kickoff_uk": "02 Jan 15:00",
+      "home": "Sunderland",
+      "away": "Hull City",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-02T17:30:00+00:00",
+      "kickoff_uk": "02 Jan 17:30",
+      "home": "AFC Bournemouth",
+      "away": "Aston Villa",
       "score": null,
       "status": "Scheduled / in progress"
     }
