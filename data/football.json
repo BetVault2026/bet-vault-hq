@@ -1,18 +1,9 @@
 {
-  "updated_utc": "2026-12-17 00:52",
+  "updated_utc": "2026-12-19 00:50",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
   "matches": [
-    {
-      "kickoff_utc": "2026-11-27T20:00:00+00:00",
-      "kickoff_uk": "27 Nov 20:00",
-      "home": "Nottingham Forest",
-      "away": "Chelsea FC",
-      "score": "3–2",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
     {
       "kickoff_utc": "2026-11-28T15:00:00+00:00",
       "kickoff_uk": "28 Nov 15:00",
@@ -600,6 +591,14 @@
       "kickoff_uk": "30 Dec 20:15",
       "home": "Ipswich Town",
       "away": "Chelsea FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-01T20:00:00+00:00",
+      "kickoff_uk": "01 Jan 20:00",
+      "home": "Leeds United",
+      "away": "Everton FC",
       "score": null,
       "status": "Scheduled / in progress"
     }
