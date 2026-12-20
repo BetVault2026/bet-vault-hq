@@ -1,26 +1,8 @@
 {
-  "updated_utc": "2026-12-14T08:58:50.305701+00:00",
+  "updated_utc": "2026-12-20T07:22:54.457742+00:00",
   "source": "https://openboxing.org/api",
   "coverage": "World-title boxing only",
   "upcoming": [
-    {
-      "date": "2026-12-19",
-      "boxer_a": "Anthony Cacace",
-      "boxer_b": "Nick Ball",
-      "status": "SCHEDULED",
-      "winner": null,
-      "method": null,
-      "weight": "Super Featherweight"
-    },
-    {
-      "date": "2026-12-19",
-      "boxer_a": "Devin Haney",
-      "boxer_b": "Liam Paro",
-      "status": "SCHEDULED",
-      "winner": null,
-      "method": null,
-      "weight": "Welterweight"
-    },
     {
       "date": "2027-01-09",
       "boxer_a": "Oscar Collazo",
