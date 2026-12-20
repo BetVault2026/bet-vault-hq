@@ -456,5 +456,36 @@
     "actual": 9,
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-20-brighton-ipswich-town-verdict",
+    "date": "2026-12-20",
+    "home": "Brighton",
+    "away": "Ipswich Town",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      4,
+      0
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-20-arsenal-manchester-united-verdict",
+    "date": "2026-12-20",
+    "home": "Arsenal",
+    "away": "Manchester United",
+    "kind": "verdict",
+    "market": "corners",
+    "threshold": 9,
+    "score": [
+      3,
+      2
+    ],
+    "actual": 10,
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
