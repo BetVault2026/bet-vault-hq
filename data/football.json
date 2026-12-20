@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-19 18:34",
+  "updated_utc": "2026-12-20 00:46",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -332,8 +332,9 @@
       "kickoff_uk": "19 Dec 12:30",
       "home": "Brentford F.C.",
       "away": "Newcastle United FC",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "1–4",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-19T15:00:00+00:00",
@@ -706,22 +707,40 @@
       "gd": 6
     },
     {
-      "team": "Brentford F.C.",
-      "played": 15,
-      "won": 6,
-      "drawn": 6,
-      "lost": 3,
-      "gf": 27,
-      "ga": 13,
-      "points": 24,
+      "team": "Newcastle United FC",
+      "played": 16,
+      "won": 7,
+      "drawn": 4,
+      "lost": 5,
+      "gf": 25,
+      "ga": 21,
+      "points": 25,
       "form": [
         "W",
         "W",
-        "D",
-        "D",
+        "L",
+        "W",
         "W"
       ],
-      "gd": 14
+      "gd": 4
+    },
+    {
+      "team": "Brentford F.C.",
+      "played": 16,
+      "won": 6,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 28,
+      "ga": 17,
+      "points": 24,
+      "form": [
+        "W",
+        "D",
+        "D",
+        "W",
+        "L"
+      ],
+      "gd": 11
     },
     {
       "team": "Leeds United",
@@ -794,24 +813,6 @@
         "W"
       ],
       "gd": 4
-    },
-    {
-      "team": "Newcastle United FC",
-      "played": 15,
-      "won": 6,
-      "drawn": 4,
-      "lost": 5,
-      "gf": 21,
-      "ga": 20,
-      "points": 22,
-      "form": [
-        "D",
-        "W",
-        "W",
-        "L",
-        "W"
-      ],
-      "gd": 1
     },
     {
       "team": "Hull City",
