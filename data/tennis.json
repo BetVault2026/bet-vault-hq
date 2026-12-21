@@ -3,7 +3,7 @@
   "coverage": "ATP and WTA singles; daily cached updates, not live scores",
   "usage": {
     "month": "2026-12",
-    "credits": 168
+    "credits": 180
   },
   "atp": {
     "upcoming": [],
@@ -1009,7 +1009,7 @@
         "points": 2940,
         "player_id": "296",
         "name": "Novak Djokovic",
-        "country": "SER"
+        "country": "SRB"
       },
       {
         "rank": 13,
@@ -1076,8 +1076,8 @@
         "country": "ARG"
       }
     ],
-    "updated_utc": "2026-12-20T11:46:08.753211+00:00",
-    "last_result_date": "2026-12-19",
+    "updated_utc": "2026-12-21T11:57:36.119833+00:00",
+    "last_result_date": "2026-12-20",
     "live_upcoming": [
       {
         "match_id": "lt-234288",
@@ -1108,10 +1108,11 @@
     ],
     "live_fixture_day": "2026-11-26",
     "live_fixture_updated_utc": "2026-12-20T11:46:10.623372+00:00",
-    "rankings_updated_utc": "2026-12-14T12:59:53.257586+00:00"
+    "rankings_updated_utc": "2026-12-21T11:57:36.119833+00:00"
   },
   "wta": {
-    "upcoming": [
+    "upcoming": [],
+    "results": [
       {
         "match_id": "187618",
         "tournament_id": "504-2026",
@@ -1119,7 +1120,7 @@
         "season": 2026,
         "surface": "hard",
         "indoor": true,
-        "starts_at": "2026-12-20T14:30:00.000Z",
+        "starts_at": "2026-12-20T15:00:00.000Z",
         "match_date": "2026-12-20",
         "draw": "main",
         "round": "Final",
@@ -1128,52 +1129,47 @@
         "player1_id": "3182",
         "player1": "Ekaterina Alexandrova",
         "player1_country": "RUS",
-        "seed1": null,
+        "seed1": 1,
         "player2_id": "3705",
         "player2": "Joanna Garland",
         "player2_country": "TPE",
-        "seed2": null,
-        "winner_id": null,
-        "status": "scheduled",
-        "outcome": null,
-        "score": null,
-        "sets1": null,
-        "sets2": null,
-        "games1": null,
-        "games2": null,
-        "updated_at": "2026-12-20T11:05:44.977Z",
-        "win_prob": {
-          "player1": 0.675,
-          "player2": 0.325,
-          "model": "glicko-wta-pregame",
-          "version": 3
-        },
-        "sets_and_games": {
-          "set_scores": {
-            "2-0": 0.467,
-            "2-1": 0.208,
-            "0-2": 0.198,
-            "1-2": 0.127
+        "seed2": 8,
+        "winner_id": "3182",
+        "status": "final",
+        "outcome": "completed",
+        "score": "7-6(5) 4-6 6-3",
+        "sets1": 2,
+        "sets2": 1,
+        "games1": 17,
+        "games2": 15,
+        "updated_at": "2026-12-21T11:05:44.684Z",
+        "sets": [
+          {
+            "set_no": 1,
+            "games1": 7,
+            "games2": 6,
+            "tiebreak1": 7,
+            "tiebreak2": 5,
+            "winner": 1
           },
-          "player1_games_margin_over": {
-            "-3.5": 0.773,
-            "-1.5": 0.71,
-            "1.5": 0.633,
-            "3.5": 0.541
+          {
+            "set_no": 2,
+            "games1": 4,
+            "games2": 6,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 2
           },
-          "total_games": {
-            "expected": 21.6,
-            "over": {
-              "19.5": 0.544,
-              "20.5": 0.477
-            }
-          },
-          "model": "tennis-sets",
-          "version": 1
-        }
-      }
-    ],
-    "results": [
+          {
+            "set_no": 3,
+            "games1": 6,
+            "games2": 3,
+            "tiebreak1": null,
+            "tiebreak2": null,
+            "winner": 1
+          }
+        ]
+      },
       {
         "match_id": "187616",
         "tournament_id": "504-2026",
@@ -5171,54 +5167,6 @@
             "winner": 2
           }
         ]
-      },
-      {
-        "match_id": "186864",
-        "tournament_id": "801-2026",
-        "tournament": "Open Angers Loire Trélazé",
-        "season": 2026,
-        "surface": "hard",
-        "indoor": true,
-        "starts_at": "2026-12-01T10:40:00.000Z",
-        "match_date": "2026-12-01",
-        "draw": "main",
-        "round": "Round 1",
-        "round_order": 11,
-        "court": "Central",
-        "player1_id": "18950",
-        "player1": "Rositsa Dencheva",
-        "player1_country": "BUL",
-        "seed1": null,
-        "player2_id": "8681",
-        "player2": "Weronika Falkowska",
-        "player2_country": "POL",
-        "seed2": null,
-        "winner_id": "8681",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-4 6-2",
-        "sets1": 0,
-        "sets2": 2,
-        "games1": 6,
-        "games2": 12,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 4,
-            "games2": 6,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          },
-          {
-            "set_no": 2,
-            "games1": 2,
-            "games2": 6,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          }
-        ]
       }
     ],
     "rankings": [
@@ -5348,7 +5296,7 @@
         "points": 2386,
         "player_id": "1774",
         "name": "Sorana Cirstea",
-        "country": "ROM"
+        "country": "ROU"
       },
       {
         "rank": 17,
@@ -5383,17 +5331,17 @@
         "country": "SUI"
       }
     ],
-    "updated_utc": "2026-12-20T11:46:08.753211+00:00",
-    "last_result_date": "2026-12-19",
-    "rankings_updated_utc": "2026-12-14T12:59:53.257586+00:00",
+    "updated_utc": "2026-12-21T11:57:36.119833+00:00",
+    "last_result_date": "2026-12-20",
+    "rankings_updated_utc": "2026-12-21T11:57:36.119833+00:00",
     "live_upcoming": [],
     "live_fixture_updated_utc": "2026-11-26T05:45:52.615049+00:00"
   },
-  "updated_utc": "2026-12-20T11:46:08.753211+00:00",
-  "last_refresh_day": "2026-12-20",
+  "updated_utc": "2026-12-21T11:57:36.119833+00:00",
+  "last_refresh_day": "2026-12-21",
   "ranking_attempt_week": "2026-48",
   "live_budget": {
-    "day": "2026-12-20",
+    "day": "2026-12-21",
     "daily_reserved": 6,
     "month": "2026-12",
     "history_reserved": 0
