@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-20T07:22:54.457742+00:00",
+  "updated_utc": "2026-12-21T07:48:51.905308+00:00",
   "source": "https://openboxing.org/api",
   "coverage": "World-title boxing only",
   "upcoming": [
@@ -59,6 +59,24 @@
     }
   ],
   "results": [
+    {
+      "date": "2026-12-19",
+      "boxer_a": "Anthony Cacace",
+      "boxer_b": "Nick Ball",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "UD",
+      "weight": "Super Featherweight"
+    },
+    {
+      "date": "2026-12-19",
+      "boxer_a": "Devin Haney",
+      "boxer_b": "Liam Paro",
+      "status": "FINISHED",
+      "winner": "BOXER A",
+      "method": "UD",
+      "weight": "Welterweight"
+    },
     {
       "date": "2026-12-13",
       "boxer_a": "Erislandy Lara",
@@ -310,24 +328,6 @@
       "winner": "BOXER A",
       "method": "UD",
       "weight": "Bantamweight"
-    },
-    {
-      "date": "2026-09-26",
-      "boxer_a": "Thanongsak Simsri",
-      "boxer_b": "Mark Vicelles",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "TKO",
-      "weight": "Light Flyweight"
-    },
-    {
-      "date": "2026-09-12",
-      "boxer_a": "Jai Opetaia",
-      "boxer_b": "Noel Mikaelian",
-      "status": "FINISHED",
-      "winner": "BOXER A",
-      "method": "TKO",
-      "weight": "Cruiserweight"
     }
   ],
   "champions": [
@@ -572,11 +572,6 @@
       "organisation": "WBA"
     },
     {
-      "name": "Liam Paro",
-      "weight": "Welterweight",
-      "organisation": "IBF"
-    },
-    {
       "name": "Jaron Ennis",
       "weight": "Super Welterweight",
       "organisation": "WBA"
@@ -720,6 +715,11 @@
       "name": "Liam Wilson",
       "weight": "Super Featherweight",
       "organisation": "WBA Regular"
+    },
+    {
+      "name": "Devin Haney",
+      "weight": "Welterweight",
+      "organisation": "IBF"
     }
   ]
 }
