@@ -487,5 +487,209 @@
     "actual": 10,
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-22-bv01-prediction",
+    "date": "2026-12-22",
+    "home": "Luton",
+    "away": "Crystal Palace U21",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 4,
+    "kickoff_uk": "19:00"
+  },
+  {
+    "id": "2026-12-22-bv02-prediction",
+    "date": "2026-12-22",
+    "home": "Notts County",
+    "away": "Blackpool",
+    "kind": "prediction",
+    "market": "both-teams-score",
+    "kickoff_uk": "19:00"
+  },
+  {
+    "id": "2026-12-22-bv03-prediction",
+    "date": "2026-12-22",
+    "home": "Inter Milan",
+    "away": "Lazio",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "20:00"
+  },
+  {
+    "id": "2026-12-23-bv06-prediction",
+    "date": "2026-12-23",
+    "home": "Ross County",
+    "away": "Montrose",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "19:45"
+  },
+  {
+    "id": "2026-12-23-bv07-prediction",
+    "date": "2026-12-23",
+    "home": "Ayr United",
+    "away": "Morton",
+    "kind": "prediction",
+    "market": "cards",
+    "threshold": 4,
+    "kickoff_uk": "19:45"
+  },
+  {
+    "id": "2026-12-23-bv08-prediction",
+    "date": "2026-12-23",
+    "home": "Elgin City",
+    "away": "Forfar",
+    "kind": "prediction",
+    "market": "both-teams-score",
+    "kickoff_uk": "19:45"
+  },
+  {
+    "id": "2026-12-24-bv09-prediction",
+    "date": "2026-12-24",
+    "home": "Al Nasr",
+    "away": "Khorfakkan",
+    "kind": "prediction",
+    "market": "both-teams-score",
+    "kickoff_uk": "12:50"
+  },
+  {
+    "id": "2026-12-24-bv11-prediction",
+    "date": "2026-12-24",
+    "home": "Ceramica Cleopatra",
+    "away": "Al Ahly",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 2,
+    "kickoff_uk": "18:00"
+  },
+  {
+    "id": "2026-12-24-bv12-prediction",
+    "date": "2026-12-24",
+    "home": "Petrojet",
+    "away": "Future FC",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 2,
+    "kickoff_uk": "18:00"
+  },
+  {
+    "id": "2026-12-25-bv14-prediction",
+    "date": "2026-12-25",
+    "home": "Stade Tunisien",
+    "away": "JS Omrane",
+    "kind": "prediction",
+    "market": "corners",
+    "threshold": 9,
+    "kickoff_uk": "13:00"
+  },
+  {
+    "id": "2026-12-25-bv15-prediction",
+    "date": "2026-12-25",
+    "home": "Shabab Al Ahli",
+    "away": "Al Wahda",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "15:35"
+  },
+  {
+    "id": "2026-12-25-bv16-prediction",
+    "date": "2026-12-25",
+    "home": "Kawkab Marrakech",
+    "away": "FUS Rabat",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 2,
+    "kickoff_uk": "20:00"
+  },
+  {
+    "id": "2026-12-26-bv17-prediction",
+    "date": "2026-12-26",
+    "home": "Oxford United",
+    "away": "Plymouth",
+    "kind": "prediction",
+    "market": "corners",
+    "threshold": 10,
+    "kickoff_uk": "15:00"
+  },
+  {
+    "id": "2026-12-26-bv18-prediction",
+    "date": "2026-12-26",
+    "home": "Tottenham",
+    "away": "Bournemouth",
+    "kind": "prediction",
+    "market": "both-teams-score",
+    "kickoff_uk": "15:00"
+  },
+  {
+    "id": "2026-12-26-bv19-prediction",
+    "date": "2026-12-26",
+    "home": "Hull City",
+    "away": "Liverpool",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "17:30"
+  },
+  {
+    "id": "2026-12-27-bv21-prediction",
+    "date": "2026-12-27",
+    "home": "Hearts",
+    "away": "Hibernian",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "12:00"
+  },
+  {
+    "id": "2026-12-27-bv23-prediction",
+    "date": "2026-12-27",
+    "home": "Manchester United",
+    "away": "Nottingham Forest",
+    "kind": "prediction",
+    "market": "both-teams-score",
+    "kickoff_uk": "16:30"
+  },
+  {
+    "id": "2026-12-27-bv24-prediction",
+    "date": "2026-12-27",
+    "home": "Crystal Palace",
+    "away": "Arsenal",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "19:00"
+  },
+  {
+    "id": "2026-12-28-bv25-prediction",
+    "date": "2026-12-28",
+    "home": "Woking",
+    "away": "Yeovil",
+    "kind": "prediction",
+    "market": "both-teams-score",
+    "kickoff_uk": "15:00"
+  },
+  {
+    "id": "2026-12-28-bv26-prediction",
+    "date": "2026-12-28",
+    "home": "Carlisle",
+    "away": "Hartlepool",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 3,
+    "kickoff_uk": "15:00"
+  },
+  {
+    "id": "2026-12-28-bv27-prediction",
+    "date": "2026-12-28",
+    "home": "Maritimo",
+    "away": "Braga",
+    "kind": "prediction",
+    "market": "goals",
+    "threshold": 2,
+    "kickoff_uk": "18:00"
   }
 ]
