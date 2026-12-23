@@ -1,18 +1,9 @@
 {
-  "updated_utc": "2026-12-21 18:43",
+  "updated_utc": "2026-12-23 00:55",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
   "matches": [
-    {
-      "kickoff_utc": "2026-12-01T20:00:00+00:00",
-      "kickoff_uk": "01 Dec 20:00",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "score": "2–0",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
     {
       "kickoff_utc": "2026-12-02T19:30:00+00:00",
       "kickoff_uk": "02 Dec 19:30",
@@ -600,6 +591,46 @@
       "kickoff_uk": "03 Jan 16:30",
       "home": "Manchester City",
       "away": "Tottenham Hotspur FC",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-05T19:30:00+00:00",
+      "kickoff_uk": "05 Jan 19:30",
+      "home": "FC Arsenal",
+      "away": "Brentford F.C.",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-05T19:30:00+00:00",
+      "kickoff_uk": "05 Jan 19:30",
+      "home": "Brighton & Hove Albion",
+      "away": "AFC Bournemouth",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-05T19:30:00+00:00",
+      "kickoff_uk": "05 Jan 19:30",
+      "home": "Everton FC",
+      "away": "Aston Villa",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-05T19:30:00+00:00",
+      "kickoff_uk": "05 Jan 19:30",
+      "home": "Nottingham Forest",
+      "away": "Hull City",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-05T20:15:00+00:00",
+      "kickoff_uk": "05 Jan 20:15",
+      "home": "Sunderland",
+      "away": "FC Liverpool",
       "score": null,
       "status": "Scheduled / in progress"
     }
