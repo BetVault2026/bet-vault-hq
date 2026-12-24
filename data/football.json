@@ -1,18 +1,9 @@
 {
-  "updated_utc": "2026-12-24 05:47",
+  "updated_utc": "2026-12-24 22:42",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
   "matches": [
-    {
-      "kickoff_utc": "2026-12-03T20:00:00+00:00",
-      "kickoff_uk": "03 Dec 20:00",
-      "home": "Tottenham Hotspur FC",
-      "away": "Fulham FC",
-      "score": "1–1",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
     {
       "kickoff_utc": "2026-12-05T12:30:00+00:00",
       "kickoff_uk": "05 Dec 12:30",
@@ -591,6 +582,14 @@
       "kickoff_uk": "06 Jan 20:15",
       "home": "Leeds United",
       "away": "Manchester City",
+      "score": null,
+      "status": "Scheduled / in progress"
+    },
+    {
+      "kickoff_utc": "2027-01-07T20:00:00+00:00",
+      "kickoff_uk": "07 Jan 20:00",
+      "home": "Manchester United FC",
+      "away": "Newcastle United FC",
       "score": null,
       "status": "Scheduled / in progress"
     }
