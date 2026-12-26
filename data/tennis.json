@@ -3,7 +3,7 @@
   "coverage": "ATP and WTA singles; daily cached updates, not live scores",
   "usage": {
     "month": "2026-12",
-    "credits": 212
+    "credits": 220
   },
   "atp": {
     "upcoming": [],
@@ -1076,8 +1076,8 @@
         "country": "ARG"
       }
     ],
-    "updated_utc": "2026-12-25T17:48:49.451627+00:00",
-    "last_result_date": "2026-12-24",
+    "updated_utc": "2026-12-26T16:52:19.846527+00:00",
+    "last_result_date": "2026-12-25",
     "live_upcoming": [
       {
         "match_id": "lt-234984",
@@ -1104,10 +1104,62 @@
         "match_date": "2027-01-01",
         "status": "upcoming",
         "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235027",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Arthur Fils",
+        "player2": "Arthur Fery",
+        "player1_country": "fra",
+        "player2_country": "gbr",
+        "starts_at": "2027-01-02T01:00:00+00:00",
+        "match_date": "2027-01-02",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235028",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Flavio Cobolli",
+        "player2": "Holger Rune",
+        "player1_country": "ita",
+        "player2_country": "den",
+        "starts_at": "2027-01-02T03:30:00+00:00",
+        "match_date": "2027-01-02",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235029",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Jiri Lehecka",
+        "player2": "Stefanos Tsitsipas",
+        "player1_country": "cze",
+        "player2_country": "gre",
+        "starts_at": "2027-01-02T08:00:00+00:00",
+        "match_date": "2027-01-02",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235030",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Ben Shelton",
+        "player2": "Alexander Shevchenko",
+        "player1_country": "usa",
+        "player2_country": "kaz",
+        "starts_at": "2027-01-02T10:30:00+00:00",
+        "match_date": "2027-01-02",
+        "status": "upcoming",
+        "source": "Live Tennis API"
       }
     ],
     "live_fixture_day": "2026-11-26",
-    "live_fixture_updated_utc": "2026-12-25T17:48:51.265786+00:00",
+    "live_fixture_updated_utc": "2026-12-26T16:52:21.480843+00:00",
     "rankings_updated_utc": "2026-12-21T11:57:36.119833+00:00"
   },
   "wta": {
@@ -2815,214 +2867,6 @@
             "winner": 1
           }
         ]
-      },
-      {
-        "match_id": "186876",
-        "tournament_id": "801-2026",
-        "tournament": "Open Angers Loire Trélazé",
-        "season": 2026,
-        "surface": "hard",
-        "indoor": true,
-        "starts_at": "2026-12-05T16:10:00.000Z",
-        "match_date": "2026-12-05",
-        "draw": "main",
-        "round": "Semifinal",
-        "round_order": 21,
-        "court": "Central",
-        "player1_id": "3508",
-        "player1": "Clara Burel",
-        "player1_country": "FRA",
-        "seed1": 8,
-        "player2_id": "16002",
-        "player2": "Teodora Kostovic",
-        "player2_country": "SER",
-        "seed2": 7,
-        "winner_id": "3508",
-        "status": "final",
-        "outcome": "completed",
-        "score": "5-7 6-4 7-6(4)",
-        "sets1": 2,
-        "sets2": 1,
-        "games1": 18,
-        "games2": 17,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 5,
-            "games2": 7,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          },
-          {
-            "set_no": 2,
-            "games1": 6,
-            "games2": 4,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          },
-          {
-            "set_no": 3,
-            "games1": 7,
-            "games2": 6,
-            "tiebreak1": 7,
-            "tiebreak2": 4,
-            "winner": 1
-          }
-        ]
-      },
-      {
-        "match_id": "186919",
-        "tournament_id": "1038-2026",
-        "tournament": "Quito Open",
-        "season": 2026,
-        "surface": "clay",
-        "indoor": false,
-        "starts_at": "2026-12-05T15:40:00.000Z",
-        "match_date": "2026-12-05",
-        "draw": "main",
-        "round": "Semifinal",
-        "round_order": 21,
-        "court": "Center Court",
-        "player1_id": "2177",
-        "player1": "Laura Pigossi",
-        "player1_country": "BRA",
-        "seed1": null,
-        "player2_id": "10197",
-        "player2": "Ipek Oz",
-        "player2_country": "TUR",
-        "seed2": null,
-        "winner_id": "10197",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-3 6-2",
-        "sets1": 0,
-        "sets2": 2,
-        "games1": 5,
-        "games2": 12,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 3,
-            "games2": 6,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          },
-          {
-            "set_no": 2,
-            "games1": 2,
-            "games2": 6,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          }
-        ]
-      },
-      {
-        "match_id": "186875",
-        "tournament_id": "801-2026",
-        "tournament": "Open Angers Loire Trélazé",
-        "season": 2026,
-        "surface": "hard",
-        "indoor": true,
-        "starts_at": "2026-12-05T14:20:00.000Z",
-        "match_date": "2026-12-05",
-        "draw": "main",
-        "round": "Semifinal",
-        "round_order": 21,
-        "court": "Central",
-        "player1_id": "14566",
-        "player1": "Aliona Falei",
-        "player1_country": "BLR",
-        "seed1": null,
-        "player2_id": "707",
-        "player2": "Zhang Shuai",
-        "player2_country": "CHN",
-        "seed2": 2,
-        "winner_id": "14566",
-        "status": "final",
-        "outcome": "completed",
-        "score": "7-5 6-3",
-        "sets1": 2,
-        "sets2": 0,
-        "games1": 13,
-        "games2": 8,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 7,
-            "games2": 5,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          },
-          {
-            "set_no": 2,
-            "games1": 6,
-            "games2": 3,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          }
-        ]
-      },
-      {
-        "match_id": "186879",
-        "tournament_id": "801-2026",
-        "tournament": "Open Angers Loire Trélazé",
-        "season": 2026,
-        "surface": "hard",
-        "indoor": true,
-        "starts_at": "2026-12-04T20:20:00.000Z",
-        "match_date": "2026-12-04",
-        "draw": "main",
-        "round": "Quarterfinal",
-        "round_order": 20,
-        "court": "Central",
-        "player1_id": "8681",
-        "player1": "Weronika Falkowska",
-        "player1_country": "POL",
-        "seed1": null,
-        "player2_id": "16002",
-        "player2": "Teodora Kostovic",
-        "player2_country": "SER",
-        "seed2": 7,
-        "winner_id": "16002",
-        "status": "final",
-        "outcome": "completed",
-        "score": "3-6 7-5 7-5",
-        "sets1": 1,
-        "sets2": 2,
-        "games1": 16,
-        "games2": 17,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 6,
-            "games2": 3,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          },
-          {
-            "set_no": 2,
-            "games1": 5,
-            "games2": 7,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          },
-          {
-            "set_no": 3,
-            "games1": 5,
-            "games2": 7,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 2
-          }
-        ]
       }
     ],
     "rankings": [
@@ -3187,8 +3031,8 @@
         "country": "SUI"
       }
     ],
-    "updated_utc": "2026-12-25T17:48:49.451627+00:00",
-    "last_result_date": "2026-12-24",
+    "updated_utc": "2026-12-26T16:52:19.846527+00:00",
+    "last_result_date": "2026-12-25",
     "rankings_updated_utc": "2026-12-21T11:57:36.119833+00:00",
     "live_upcoming": [
       {
@@ -3216,15 +3060,67 @@
         "match_date": "2027-01-01",
         "status": "upcoming",
         "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235016",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Diane Parry",
+        "player2": "Emma Raducanu",
+        "player1_country": "fra",
+        "player2_country": "gbr",
+        "starts_at": "2027-01-01T23:30:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235024",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Elisabetta Cocciaretto",
+        "player2": "Clara Tauson",
+        "player1_country": "ita",
+        "player2_country": "den",
+        "starts_at": "2027-01-02T02:00:00+00:00",
+        "match_date": "2027-01-02",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235025",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Maria Sakkari",
+        "player2": "Linda Noskova",
+        "player1_country": "gre",
+        "player2_country": "cze",
+        "starts_at": "2027-01-02T06:30:00+00:00",
+        "match_date": "2027-01-02",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235026",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Coco Gauff",
+        "player2": "Yulia Putintseva",
+        "player1_country": "usa",
+        "player2_country": "kaz",
+        "starts_at": "2027-01-02T09:00:00+00:00",
+        "match_date": "2027-01-02",
+        "status": "upcoming",
+        "source": "Live Tennis API"
       }
     ],
-    "live_fixture_updated_utc": "2026-12-25T17:48:51.265786+00:00"
+    "live_fixture_updated_utc": "2026-12-26T16:52:21.480843+00:00"
   },
-  "updated_utc": "2026-12-25T17:48:49.451627+00:00",
-  "last_refresh_day": "2026-12-25",
+  "updated_utc": "2026-12-26T16:52:19.846527+00:00",
+  "last_refresh_day": "2026-12-26",
   "ranking_attempt_week": "2026-48",
   "live_budget": {
-    "day": "2026-12-25",
+    "day": "2026-12-26",
     "daily_reserved": 6,
     "month": "2026-12",
     "history_reserved": 0
