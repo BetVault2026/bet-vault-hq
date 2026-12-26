@@ -1,63 +1,9 @@
 {
-  "updated_utc": "2026-12-26 12:47",
+  "updated_utc": "2026-12-26 21:37",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
   "matches": [
-    {
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "kickoff_uk": "05 Dec 15:00",
-      "home": "AFC Bournemouth",
-      "away": "Hull City",
-      "score": "0–2",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "kickoff_uk": "05 Dec 15:00",
-      "home": "Aston Villa",
-      "away": "Crystal Palace FC",
-      "score": "3–3",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "kickoff_uk": "05 Dec 15:00",
-      "home": "Leeds United",
-      "away": "Ipswich Town",
-      "score": "2–1",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-12-05T16:35:00+00:00",
-      "kickoff_uk": "05 Dec 16:35",
-      "home": "Manchester United FC",
-      "away": "Coventry City",
-      "score": "3–1",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "kickoff_uk": "05 Dec 17:30",
-      "home": "Nottingham Forest",
-      "away": "Brighton & Hove Albion",
-      "score": "0–0",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
-    {
-      "kickoff_utc": "2026-12-05T20:00:00+00:00",
-      "kickoff_uk": "05 Dec 20:00",
-      "home": "Brentford F.C.",
-      "away": "Manchester City",
-      "score": "1–1",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
     {
       "kickoff_utc": "2026-12-06T14:00:00+00:00",
       "kickoff_uk": "06 Dec 14:00",
@@ -270,48 +216,54 @@
       "kickoff_uk": "26 Dec 12:30",
       "home": "Aston Villa",
       "away": "Leeds United",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "2–0",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "kickoff_uk": "26 Dec 15:00",
       "home": "Everton FC",
       "away": "Sunderland",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "0–2",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "kickoff_uk": "26 Dec 15:00",
       "home": "Fulham FC",
       "away": "Brighton & Hove Albion",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "0–4",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "kickoff_uk": "26 Dec 15:00",
       "home": "Ipswich Town",
       "away": "Brentford F.C.",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "0–0",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-26T15:00:00+00:00",
       "kickoff_uk": "26 Dec 15:00",
       "home": "Tottenham Hotspur FC",
       "away": "AFC Bournemouth",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "1–0",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-26T17:30:00+00:00",
       "kickoff_uk": "26 Dec 17:30",
       "home": "Hull City",
       "away": "FC Liverpool",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "1–1",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-26T20:00:00+00:00",
@@ -606,6 +558,24 @@
       "gd": 14
     },
     {
+      "team": "Brighton & Hove Albion",
+      "played": 17,
+      "won": 10,
+      "drawn": 3,
+      "lost": 4,
+      "gf": 36,
+      "ga": 11,
+      "points": 33,
+      "form": [
+        "D",
+        "D",
+        "W",
+        "W",
+        "W"
+      ],
+      "gd": 25
+    },
+    {
       "team": "Manchester City",
       "played": 16,
       "won": 9,
@@ -624,74 +594,92 @@
       "gd": 11
     },
     {
-      "team": "Brighton & Hove Albion",
-      "played": 16,
-      "won": 9,
-      "drawn": 3,
-      "lost": 4,
-      "gf": 32,
-      "ga": 11,
+      "team": "FC Liverpool",
+      "played": 17,
+      "won": 8,
+      "drawn": 6,
+      "lost": 3,
+      "gf": 24,
+      "ga": 17,
       "points": 30,
       "form": [
-        "L",
-        "D",
-        "D",
-        "W",
-        "W"
-      ],
-      "gd": 21
-    },
-    {
-      "team": "FC Liverpool",
-      "played": 16,
-      "won": 8,
-      "drawn": 5,
-      "lost": 3,
-      "gf": 23,
-      "ga": 16,
-      "points": 29,
-      "form": [
-        "D",
         "W",
         "L",
         "D",
-        "W"
+        "W",
+        "D"
       ],
       "gd": 7
     },
     {
-      "team": "Leeds United",
-      "played": 16,
+      "team": "Aston Villa",
+      "played": 17,
       "won": 7,
-      "drawn": 6,
+      "drawn": 7,
       "lost": 3,
-      "gf": 22,
-      "ga": 12,
-      "points": 27,
+      "gf": 31,
+      "ga": 23,
+      "points": 28,
       "form": [
         "W",
+        "D",
+        "W",
+        "W",
+        "W"
+      ],
+      "gd": 8
+    },
+    {
+      "team": "Leeds United",
+      "played": 17,
+      "won": 7,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 22,
+      "ga": 14,
+      "points": 27,
+      "form": [
         "L",
         "W",
         "D",
-        "W"
+        "W",
+        "L"
       ],
-      "gd": 10
+      "gd": 8
     },
     {
-      "team": "Aston Villa",
-      "played": 16,
+      "team": "Brentford F.C.",
+      "played": 17,
       "won": 6,
       "drawn": 7,
-      "lost": 3,
-      "gf": 29,
-      "ga": 23,
+      "lost": 4,
+      "gf": 28,
+      "ga": 17,
+      "points": 25,
+      "form": [
+        "D",
+        "D",
+        "W",
+        "L",
+        "D"
+      ],
+      "gd": 11
+    },
+    {
+      "team": "Hull City",
+      "played": 17,
+      "won": 6,
+      "drawn": 7,
+      "lost": 4,
+      "gf": 23,
+      "ga": 17,
       "points": 25,
       "form": [
         "D",
         "W",
-        "D",
         "W",
-        "W"
+        "L",
+        "D"
       ],
       "gd": 6
     },
@@ -715,57 +703,21 @@
     },
     {
       "team": "AFC Bournemouth",
-      "played": 16,
+      "played": 17,
       "won": 7,
       "drawn": 4,
-      "lost": 5,
+      "lost": 6,
       "gf": 22,
-      "ga": 21,
+      "ga": 22,
       "points": 25,
       "form": [
-        "W",
         "D",
         "L",
         "L",
-        "D"
-      ],
-      "gd": 1
-    },
-    {
-      "team": "Brentford F.C.",
-      "played": 16,
-      "won": 6,
-      "drawn": 6,
-      "lost": 4,
-      "gf": 28,
-      "ga": 17,
-      "points": 24,
-      "form": [
-        "W",
         "D",
-        "D",
-        "W",
         "L"
       ],
-      "gd": 11
-    },
-    {
-      "team": "Hull City",
-      "played": 16,
-      "won": 6,
-      "drawn": 6,
-      "lost": 4,
-      "gf": 22,
-      "ga": 16,
-      "points": 24,
-      "form": [
-        "W",
-        "D",
-        "W",
-        "W",
-        "L"
-      ],
-      "gd": 6
+      "gd": 0
     },
     {
       "team": "Chelsea FC",
@@ -787,21 +739,21 @@
     },
     {
       "team": "Tottenham Hotspur FC",
-      "played": 16,
-      "won": 5,
+      "played": 17,
+      "won": 6,
       "drawn": 5,
       "lost": 6,
-      "gf": 17,
+      "gf": 18,
       "ga": 17,
-      "points": 20,
+      "points": 23,
       "form": [
-        "W",
         "D",
         "D",
         "L",
-        "L"
+        "L",
+        "W"
       ],
-      "gd": 0
+      "gd": 1
     },
     {
       "team": "Nottingham Forest",
@@ -823,21 +775,39 @@
     },
     {
       "team": "Everton FC",
-      "played": 16,
+      "played": 17,
       "won": 4,
       "drawn": 6,
-      "lost": 6,
+      "lost": 7,
       "gf": 18,
-      "ga": 23,
+      "ga": 25,
       "points": 18,
       "form": [
-        "D",
         "L",
         "D",
+        "L",
         "L",
         "L"
       ],
-      "gd": -5
+      "gd": -7
+    },
+    {
+      "team": "Sunderland",
+      "played": 17,
+      "won": 4,
+      "drawn": 5,
+      "lost": 8,
+      "gf": 16,
+      "ga": 25,
+      "points": 17,
+      "form": [
+        "L",
+        "W",
+        "D",
+        "D",
+        "W"
+      ],
+      "gd": -9
     },
     {
       "team": "Coventry City",
@@ -858,40 +828,40 @@
       "gd": -17
     },
     {
-      "team": "Sunderland",
-      "played": 16,
-      "won": 3,
-      "drawn": 5,
-      "lost": 8,
-      "gf": 14,
-      "ga": 25,
-      "points": 14,
-      "form": [
-        "L",
-        "L",
-        "W",
-        "D",
-        "D"
-      ],
-      "gd": -11
-    },
-    {
       "team": "Fulham FC",
-      "played": 16,
+      "played": 17,
       "won": 2,
       "drawn": 7,
-      "lost": 7,
+      "lost": 8,
       "gf": 15,
-      "ga": 23,
+      "ga": 27,
       "points": 13,
       "form": [
+        "D",
+        "D",
         "L",
-        "D",
-        "D",
         "L",
         "L"
       ],
-      "gd": -8
+      "gd": -12
+    },
+    {
+      "team": "Ipswich Town",
+      "played": 17,
+      "won": 3,
+      "drawn": 4,
+      "lost": 10,
+      "gf": 18,
+      "ga": 35,
+      "points": 13,
+      "form": [
+        "L",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "gd": -17
     },
     {
       "team": "Crystal Palace FC",
@@ -910,24 +880,6 @@
         "D"
       ],
       "gd": -16
-    },
-    {
-      "team": "Ipswich Town",
-      "played": 16,
-      "won": 3,
-      "drawn": 3,
-      "lost": 10,
-      "gf": 18,
-      "ga": 35,
-      "points": 12,
-      "form": [
-        "D",
-        "L",
-        "L",
-        "L",
-        "L"
-      ],
-      "gd": -17
     },
     {
       "team": "Manchester United FC",
