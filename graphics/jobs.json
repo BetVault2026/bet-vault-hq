@@ -720,5 +720,109 @@
     ],
     "final_verified": true,
     "prediction_verified": true
+  },
+  {
+    "id": "2026-12-22-luton-crystal-palace-u21-verdict",
+    "date": "2026-12-22",
+    "home": "Luton Town",
+    "away": "Crystal Palace U21",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 4,
+    "score": [
+      5,
+      1
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-23-ross-county-montrose-verdict",
+    "date": "2026-12-23",
+    "home": "Ross County",
+    "away": "Montrose",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      0,
+      0
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-23-ayr-united-morton-verdict",
+    "date": "2026-12-23",
+    "home": "Ayr United",
+    "away": "Morton",
+    "kind": "verdict",
+    "market": "cards",
+    "threshold": 4,
+    "score": [
+      1,
+      0
+    ],
+    "final_verified": true,
+    "prediction_verified": true,
+    "actual": 7
+  },
+  {
+    "id": "2026-12-23-elgin-city-forfar-verdict",
+    "date": "2026-12-23",
+    "home": "Elgin City",
+    "away": "Forfar",
+    "kind": "verdict",
+    "market": "both-teams-score",
+    "score": [
+      0,
+      4
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-24-al-nasr-khorfakkan-verdict",
+    "date": "2026-12-24",
+    "home": "Al Nasr",
+    "away": "Khorfakkan",
+    "kind": "verdict",
+    "market": "both-teams-score",
+    "score": [
+      3,
+      1
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-24-ceramica-cleopatra-al-ahly-verdict",
+    "date": "2026-12-24",
+    "home": "Ceramica Cleopatra",
+    "away": "Al Ahly",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 2,
+    "score": [
+      2,
+      2
+    ],
+    "final_verified": true,
+    "prediction_verified": true
+  },
+  {
+    "id": "2026-12-25-shabab-al-ahli-al-wahda-verdict",
+    "date": "2026-12-25",
+    "home": "Shabab Al Ahli",
+    "away": "Al Wahda",
+    "kind": "verdict",
+    "market": "goals",
+    "threshold": 3,
+    "score": [
+      1,
+      2
+    ],
+    "final_verified": true,
+    "prediction_verified": true
   }
 ]
