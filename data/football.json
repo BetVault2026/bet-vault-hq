@@ -1,18 +1,9 @@
 {
-  "updated_utc": "2026-12-24 22:42",
+  "updated_utc": "2026-12-26 12:47",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
   "matches": [
-    {
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "kickoff_uk": "05 Dec 12:30",
-      "home": "Chelsea FC",
-      "away": "FC Liverpool",
-      "score": "3–0",
-      "status": "Finished",
-      "score_source": "OpenLigaDB"
-    },
     {
       "kickoff_utc": "2026-12-05T15:00:00+00:00",
       "kickoff_uk": "05 Dec 15:00",
@@ -270,8 +261,9 @@
       "kickoff_uk": "21 Dec 20:00",
       "home": "Chelsea FC",
       "away": "Aston Villa",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "0–2",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-26T12:30:00+00:00",
@@ -686,6 +678,24 @@
       "gd": 10
     },
     {
+      "team": "Aston Villa",
+      "played": 16,
+      "won": 6,
+      "drawn": 7,
+      "lost": 3,
+      "gf": 29,
+      "ga": 23,
+      "points": 25,
+      "form": [
+        "D",
+        "W",
+        "D",
+        "W",
+        "W"
+      ],
+      "gd": 6
+    },
+    {
       "team": "Newcastle United FC",
       "played": 16,
       "won": 7,
@@ -759,39 +769,21 @@
     },
     {
       "team": "Chelsea FC",
-      "played": 15,
+      "played": 16,
       "won": 7,
       "drawn": 2,
-      "lost": 6,
+      "lost": 7,
       "gf": 30,
-      "ga": 27,
+      "ga": 29,
       "points": 23,
       "form": [
         "L",
-        "L",
         "W",
         "W",
-        "D"
+        "D",
+        "L"
       ],
-      "gd": 3
-    },
-    {
-      "team": "Aston Villa",
-      "played": 15,
-      "won": 5,
-      "drawn": 7,
-      "lost": 3,
-      "gf": 27,
-      "ga": 23,
-      "points": 22,
-      "form": [
-        "D",
-        "D",
-        "W",
-        "D",
-        "W"
-      ],
-      "gd": 4
+      "gd": 1
     },
     {
       "team": "Tottenham Hotspur FC",
