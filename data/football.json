@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-26 21:37",
+  "updated_utc": "2026-12-27 05:22",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -270,8 +270,9 @@
       "kickoff_uk": "26 Dec 20:00",
       "home": "Newcastle United FC",
       "away": "Manchester City",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "1–2",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-27T14:00:00+00:00",
@@ -558,6 +559,24 @@
       "gd": 14
     },
     {
+      "team": "Manchester City",
+      "played": 17,
+      "won": 10,
+      "drawn": 4,
+      "lost": 3,
+      "gf": 34,
+      "ga": 22,
+      "points": 34,
+      "form": [
+        "W",
+        "D",
+        "D",
+        "W",
+        "W"
+      ],
+      "gd": 12
+    },
+    {
       "team": "Brighton & Hove Albion",
       "played": 17,
       "won": 10,
@@ -574,24 +593,6 @@
         "W"
       ],
       "gd": 25
-    },
-    {
-      "team": "Manchester City",
-      "played": 16,
-      "won": 9,
-      "drawn": 4,
-      "lost": 3,
-      "gf": 32,
-      "ga": 21,
-      "points": 31,
-      "form": [
-        "D",
-        "W",
-        "D",
-        "D",
-        "W"
-      ],
-      "gd": 11
     },
     {
       "team": "FC Liverpool",
@@ -685,21 +686,21 @@
     },
     {
       "team": "Newcastle United FC",
-      "played": 16,
+      "played": 17,
       "won": 7,
       "drawn": 4,
-      "lost": 5,
-      "gf": 25,
-      "ga": 21,
+      "lost": 6,
+      "gf": 26,
+      "ga": 23,
       "points": 25,
       "form": [
         "W",
-        "W",
         "L",
         "W",
-        "W"
+        "W",
+        "L"
       ],
-      "gd": 4
+      "gd": 3
     },
     {
       "team": "AFC Bournemouth",
