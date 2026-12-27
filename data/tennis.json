@@ -3,7 +3,7 @@
   "coverage": "ATP and WTA singles; daily cached updates, not live scores",
   "usage": {
     "month": "2026-12",
-    "credits": 220
+    "credits": 228
   },
   "atp": {
     "upcoming": [],
@@ -1076,8 +1076,8 @@
         "country": "ARG"
       }
     ],
-    "updated_utc": "2026-12-26T16:52:19.846527+00:00",
-    "last_result_date": "2026-12-25",
+    "updated_utc": "2026-12-27T17:23:55.002638+00:00",
+    "last_result_date": "2026-12-26",
     "live_upcoming": [
       {
         "match_id": "lt-234984",
@@ -1156,10 +1156,62 @@
         "match_date": "2027-01-02",
         "status": "upcoming",
         "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235147",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Tomas Martin Etcheverry",
+        "player2": "Alexander Blockx",
+        "player1_country": "arg",
+        "player2_country": "bel",
+        "starts_at": "2027-01-02T23:30:00+00:00",
+        "match_date": "2027-01-02",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235151",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Yannick Hanfmann",
+        "player2": "Jerome Kym",
+        "player1_country": "ger",
+        "player2_country": "sui",
+        "starts_at": "2027-01-03T02:00:00+00:00",
+        "match_date": "2027-01-03",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235152",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Rinky Hijikata",
+        "player2": "Arthur Fery",
+        "player1_country": "aus",
+        "player2_country": "gbr",
+        "starts_at": "2027-01-03T08:00:00+00:00",
+        "match_date": "2027-01-03",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235153",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Felix Auger-Aliassime",
+        "player2": "Flavio Cobolli",
+        "player1_country": "can",
+        "player2_country": "ita",
+        "starts_at": "2027-01-03T10:30:00+00:00",
+        "match_date": "2027-01-03",
+        "status": "upcoming",
+        "source": "Live Tennis API"
       }
     ],
     "live_fixture_day": "2026-11-26",
-    "live_fixture_updated_utc": "2026-12-26T16:52:21.480843+00:00",
+    "live_fixture_updated_utc": "2026-12-27T17:23:56.964229+00:00",
     "rankings_updated_utc": "2026-12-21T11:57:36.119833+00:00"
   },
   "wta": {
@@ -2715,158 +2767,6 @@
             "winner": 2
           }
         ]
-      },
-      {
-        "match_id": "186920",
-        "tournament_id": "1038-2026",
-        "tournament": "Quito Open",
-        "season": 2026,
-        "surface": "clay",
-        "indoor": false,
-        "starts_at": "2026-12-06T16:10:00.000Z",
-        "match_date": "2026-12-06",
-        "draw": "main",
-        "round": "Final",
-        "round_order": 22,
-        "court": "Center Court",
-        "player1_id": "10197",
-        "player1": "Ipek Oz",
-        "player1_country": "TUR",
-        "seed1": null,
-        "player2_id": "6769",
-        "player2": "Darja Semenistaja",
-        "player2_country": "LAT",
-        "seed2": 4,
-        "winner_id": "10197",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-1 6-0",
-        "sets1": 2,
-        "sets2": 0,
-        "games1": 12,
-        "games2": 1,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 6,
-            "games2": 1,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          },
-          {
-            "set_no": 2,
-            "games1": 6,
-            "games2": 0,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          }
-        ]
-      },
-      {
-        "match_id": "186881",
-        "tournament_id": "801-2026",
-        "tournament": "Open Angers Loire Trélazé",
-        "season": 2026,
-        "surface": "hard",
-        "indoor": true,
-        "starts_at": "2026-12-06T14:25:00.000Z",
-        "match_date": "2026-12-06",
-        "draw": "main",
-        "round": "Final",
-        "round_order": 22,
-        "court": "Central",
-        "player1_id": "3508",
-        "player1": "Clara Burel",
-        "player1_country": "FRA",
-        "seed1": 8,
-        "player2_id": "14566",
-        "player2": "Aliona Falei",
-        "player2_country": "BLR",
-        "seed2": null,
-        "winner_id": "3508",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-7(4) 7-6(2) 6-4",
-        "sets1": 2,
-        "sets2": 1,
-        "games1": 19,
-        "games2": 17,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 6,
-            "games2": 7,
-            "tiebreak1": 4,
-            "tiebreak2": 7,
-            "winner": 2
-          },
-          {
-            "set_no": 2,
-            "games1": 7,
-            "games2": 6,
-            "tiebreak1": 7,
-            "tiebreak2": 2,
-            "winner": 1
-          },
-          {
-            "set_no": 3,
-            "games1": 6,
-            "games2": 4,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          }
-        ]
-      },
-      {
-        "match_id": "186918",
-        "tournament_id": "1038-2026",
-        "tournament": "Quito Open",
-        "season": 2026,
-        "surface": "clay",
-        "indoor": false,
-        "starts_at": "2026-12-05T17:45:00.000Z",
-        "match_date": "2026-12-05",
-        "draw": "main",
-        "round": "Semifinal",
-        "round_order": 21,
-        "court": "Center Court",
-        "player1_id": "6769",
-        "player1": "Darja Semenistaja",
-        "player1_country": "LAT",
-        "seed1": 4,
-        "player2_id": "6209",
-        "player2": "Anastasia Zolotareva",
-        "player2_country": "RUS",
-        "seed2": null,
-        "winner_id": "6769",
-        "status": "final",
-        "outcome": "completed",
-        "score": "6-2 7-5",
-        "sets1": 2,
-        "sets2": 0,
-        "games1": 13,
-        "games2": 7,
-        "sets": [
-          {
-            "set_no": 1,
-            "games1": 6,
-            "games2": 2,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          },
-          {
-            "set_no": 2,
-            "games1": 7,
-            "games2": 5,
-            "tiebreak1": null,
-            "tiebreak2": null,
-            "winner": 1
-          }
-        ]
       }
     ],
     "rankings": [
@@ -3031,8 +2931,8 @@
         "country": "SUI"
       }
     ],
-    "updated_utc": "2026-12-26T16:52:19.846527+00:00",
-    "last_result_date": "2026-12-25",
+    "updated_utc": "2026-12-27T17:23:55.002638+00:00",
+    "last_result_date": "2026-12-26",
     "rankings_updated_utc": "2026-12-21T11:57:36.119833+00:00",
     "live_upcoming": [
       {
@@ -3112,15 +3012,67 @@
         "match_date": "2027-01-02",
         "status": "upcoming",
         "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235154",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Solana Sierra",
+        "player2": "Elise Mertens",
+        "player1_country": "arg",
+        "player2_country": "bel",
+        "starts_at": "2027-01-03T01:00:00+00:00",
+        "match_date": "2027-01-03",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235155",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Belinda Bencic",
+        "player2": "Tamara Korpatsch",
+        "player1_country": "sui",
+        "player2_country": "ger",
+        "starts_at": "2027-01-03T03:30:00+00:00",
+        "match_date": "2027-01-03",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235156",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Talia Gibson",
+        "player2": "Emma Raducanu",
+        "player1_country": "aus",
+        "player2_country": "gbr",
+        "starts_at": "2027-01-03T06:30:00+00:00",
+        "match_date": "2027-01-03",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235157",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Victoria Mboko",
+        "player2": "Elisabetta Cocciaretto",
+        "player1_country": "can",
+        "player2_country": "ita",
+        "starts_at": "2027-01-03T09:00:00+00:00",
+        "match_date": "2027-01-03",
+        "status": "upcoming",
+        "source": "Live Tennis API"
       }
     ],
-    "live_fixture_updated_utc": "2026-12-26T16:52:21.480843+00:00"
+    "live_fixture_updated_utc": "2026-12-27T17:23:56.964229+00:00"
   },
-  "updated_utc": "2026-12-26T16:52:19.846527+00:00",
-  "last_refresh_day": "2026-12-26",
+  "updated_utc": "2026-12-27T17:23:55.002638+00:00",
+  "last_refresh_day": "2026-12-27",
   "ranking_attempt_week": "2026-48",
   "live_budget": {
-    "day": "2026-12-26",
+    "day": "2026-12-27",
     "daily_reserved": 6,
     "month": "2026-12",
     "history_reserved": 0
