@@ -3,7 +3,7 @@
   "coverage": "ATP and WTA singles; daily cached updates, not live scores",
   "usage": {
     "month": "2026-12",
-    "credits": 228
+    "credits": 240
   },
   "atp": {
     "upcoming": [],
@@ -1076,8 +1076,8 @@
         "country": "ARG"
       }
     ],
-    "updated_utc": "2026-12-27T17:23:55.002638+00:00",
-    "last_result_date": "2026-12-26",
+    "updated_utc": "2026-12-28T21:32:22.984933+00:00",
+    "last_result_date": "2026-12-27",
     "live_upcoming": [
       {
         "match_id": "lt-234984",
@@ -1208,11 +1208,63 @@
         "match_date": "2027-01-03",
         "status": "upcoming",
         "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235263",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Jiri Lehecka",
+        "player2": "Fabian Marozsan",
+        "player1_country": "cze",
+        "player2_country": "hun",
+        "starts_at": "2027-01-03T23:30:00+00:00",
+        "match_date": "2027-01-03",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235277",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Yannick Hanfmann",
+        "player2": "Hubert Hurkacz",
+        "player1_country": "ger",
+        "player2_country": "pol",
+        "starts_at": "2027-01-04T02:00:00+00:00",
+        "match_date": "2027-01-04",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235278",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Rafael Jodar",
+        "player2": "Tomas Martin Etcheverry",
+        "player1_country": "esp",
+        "player2_country": "arg",
+        "starts_at": "2027-01-04T08:00:00+00:00",
+        "match_date": "2027-01-04",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235279",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Ben Shelton",
+        "player2": "Dino Prizmic",
+        "player1_country": "usa",
+        "player2_country": "cro",
+        "starts_at": "2027-01-04T09:00:00+00:00",
+        "match_date": "2027-01-04",
+        "status": "upcoming",
+        "source": "Live Tennis API"
       }
     ],
     "live_fixture_day": "2026-11-26",
-    "live_fixture_updated_utc": "2026-12-27T17:23:56.964229+00:00",
-    "rankings_updated_utc": "2026-12-21T11:57:36.119833+00:00"
+    "live_fixture_updated_utc": "2026-12-28T21:32:25.956083+00:00",
+    "rankings_updated_utc": "2026-12-28T21:32:22.984933+00:00"
   },
   "wta": {
     "upcoming": [],
@@ -2931,9 +2983,9 @@
         "country": "SUI"
       }
     ],
-    "updated_utc": "2026-12-27T17:23:55.002638+00:00",
-    "last_result_date": "2026-12-26",
-    "rankings_updated_utc": "2026-12-21T11:57:36.119833+00:00",
+    "updated_utc": "2026-12-28T21:32:22.984933+00:00",
+    "last_result_date": "2026-12-27",
+    "rankings_updated_utc": "2026-12-28T21:32:22.984933+00:00",
     "live_upcoming": [
       {
         "match_id": "lt-234981",
@@ -3064,15 +3116,67 @@
         "match_date": "2027-01-03",
         "status": "upcoming",
         "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235280",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Anna Bondar",
+        "player2": "Linda Noskova",
+        "player1_country": "hun",
+        "player2_country": "cze",
+        "starts_at": "2027-01-04T01:00:00+00:00",
+        "match_date": "2027-01-04",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235281",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Tamara Korpatsch",
+        "player2": "Maja Chwalinska",
+        "player1_country": "ger",
+        "player2_country": "pol",
+        "starts_at": "2027-01-04T03:30:00+00:00",
+        "match_date": "2027-01-04",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235282",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Solana Sierra",
+        "player2": "Paula Badosa",
+        "player1_country": "arg",
+        "player2_country": "esp",
+        "starts_at": "2027-01-04T06:30:00+00:00",
+        "match_date": "2027-01-04",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235283",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Coco Gauff",
+        "player2": "Donna Vekic",
+        "player1_country": "usa",
+        "player2_country": "cro",
+        "starts_at": "2027-01-04T10:30:00+00:00",
+        "match_date": "2027-01-04",
+        "status": "upcoming",
+        "source": "Live Tennis API"
       }
     ],
-    "live_fixture_updated_utc": "2026-12-27T17:23:56.964229+00:00"
+    "live_fixture_updated_utc": "2026-12-28T21:32:25.956083+00:00"
   },
-  "updated_utc": "2026-12-27T17:23:55.002638+00:00",
-  "last_refresh_day": "2026-12-27",
+  "updated_utc": "2026-12-28T21:32:22.984933+00:00",
+  "last_refresh_day": "2026-12-28",
   "ranking_attempt_week": "2026-48",
   "live_budget": {
-    "day": "2026-12-27",
+    "day": "2026-12-28",
     "daily_reserved": 6,
     "month": "2026-12",
     "history_reserved": 0
