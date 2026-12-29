@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-27 22:02",
+  "updated_utc": "2026-12-29 23:22",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -279,24 +279,27 @@
       "kickoff_uk": "29 Dec 19:30",
       "home": "Hull City",
       "away": "Leeds United",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "0–5",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-29T19:30:00+00:00",
       "kickoff_uk": "29 Dec 19:30",
       "home": "Tottenham Hotspur FC",
       "away": "Brighton & Hove Albion",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "1–1",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-29T20:15:00+00:00",
       "kickoff_uk": "29 Dec 20:15",
       "home": "Everton FC",
       "away": "Manchester City",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "0–0",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2026-12-30T19:30:00+00:00",
@@ -536,39 +539,57 @@
     },
     {
       "team": "Manchester City",
-      "played": 17,
+      "played": 18,
       "won": 10,
-      "drawn": 4,
+      "drawn": 5,
       "lost": 3,
       "gf": 34,
       "ga": 22,
-      "points": 34,
+      "points": 35,
       "form": [
-        "W",
         "D",
         "D",
         "W",
-        "W"
+        "W",
+        "D"
       ],
       "gd": 12
     },
     {
       "team": "Brighton & Hove Albion",
-      "played": 17,
+      "played": 18,
       "won": 10,
-      "drawn": 3,
+      "drawn": 4,
       "lost": 4,
-      "gf": 36,
-      "ga": 11,
-      "points": 33,
+      "gf": 37,
+      "ga": 12,
+      "points": 34,
       "form": [
         "D",
-        "D",
         "W",
         "W",
-        "W"
+        "W",
+        "D"
       ],
       "gd": 25
+    },
+    {
+      "team": "Leeds United",
+      "played": 18,
+      "won": 8,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 27,
+      "ga": 14,
+      "points": 30,
+      "form": [
+        "W",
+        "D",
+        "W",
+        "L",
+        "W"
+      ],
+      "gd": 13
     },
     {
       "team": "FC Liverpool",
@@ -603,24 +624,6 @@
         "W",
         "W",
         "W"
-      ],
-      "gd": 8
-    },
-    {
-      "team": "Leeds United",
-      "played": 17,
-      "won": 7,
-      "drawn": 6,
-      "lost": 4,
-      "gf": 22,
-      "ga": 14,
-      "points": 27,
-      "form": [
-        "L",
-        "W",
-        "D",
-        "W",
-        "L"
       ],
       "gd": 8
     },
@@ -661,24 +664,6 @@
       "gd": 3
     },
     {
-      "team": "Hull City",
-      "played": 17,
-      "won": 6,
-      "drawn": 7,
-      "lost": 4,
-      "gf": 23,
-      "ga": 17,
-      "points": 25,
-      "form": [
-        "D",
-        "W",
-        "W",
-        "L",
-        "D"
-      ],
-      "gd": 6
-    },
-    {
       "team": "Newcastle United FC",
       "played": 17,
       "won": 7,
@@ -697,20 +682,38 @@
       "gd": 3
     },
     {
-      "team": "Tottenham Hotspur FC",
-      "played": 17,
+      "team": "Hull City",
+      "played": 18,
       "won": 6,
-      "drawn": 5,
+      "drawn": 7,
+      "lost": 5,
+      "gf": 23,
+      "ga": 22,
+      "points": 25,
+      "form": [
+        "W",
+        "W",
+        "L",
+        "D",
+        "L"
+      ],
+      "gd": 1
+    },
+    {
+      "team": "Tottenham Hotspur FC",
+      "played": 18,
+      "won": 6,
+      "drawn": 6,
       "lost": 6,
-      "gf": 18,
-      "ga": 17,
-      "points": 23,
+      "gf": 19,
+      "ga": 18,
+      "points": 24,
       "form": [
         "D",
-        "D",
         "L",
         "L",
-        "W"
+        "W",
+        "D"
       ],
       "gd": 1
     },
@@ -733,6 +736,24 @@
       "gd": -1
     },
     {
+      "team": "Everton FC",
+      "played": 18,
+      "won": 4,
+      "drawn": 7,
+      "lost": 7,
+      "gf": 18,
+      "ga": 25,
+      "points": 19,
+      "form": [
+        "D",
+        "L",
+        "L",
+        "L",
+        "D"
+      ],
+      "gd": -7
+    },
+    {
       "team": "Nottingham Forest",
       "played": 17,
       "won": 4,
@@ -749,24 +770,6 @@
         "L"
       ],
       "gd": -6
-    },
-    {
-      "team": "Everton FC",
-      "played": 17,
-      "won": 4,
-      "drawn": 6,
-      "lost": 7,
-      "gf": 18,
-      "ga": 25,
-      "points": 18,
-      "form": [
-        "L",
-        "D",
-        "L",
-        "L",
-        "L"
-      ],
-      "gd": -7
     },
     {
       "team": "Sunderland",
