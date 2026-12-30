@@ -3,7 +3,7 @@
   "coverage": "ATP and WTA singles; daily cached updates, not live scores",
   "usage": {
     "month": "2026-12",
-    "credits": 248
+    "credits": 256
   },
   "atp": {
     "upcoming": [],
@@ -1076,8 +1076,8 @@
         "country": "ARG"
       }
     ],
-    "updated_utc": "2026-12-29T18:53:15.733537+00:00",
-    "last_result_date": "2026-12-28",
+    "updated_utc": "2026-12-30T18:29:39.484725+00:00",
+    "last_result_date": "2026-12-29",
     "live_upcoming": [
       {
         "match_id": "lt-234984",
@@ -1299,10 +1299,23 @@
         "match_date": "2027-01-05",
         "status": "upcoming",
         "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235590",
+        "tournament": "ATP United Cup",
+        "round": "ATP",
+        "player1": "Rafael Jodar",
+        "player2": "Alexander Blockx",
+        "player1_country": "esp",
+        "player2_country": "bel",
+        "starts_at": "2027-01-06T01:00:00+00:00",
+        "match_date": "2027-01-06",
+        "status": "upcoming",
+        "source": "Live Tennis API"
       }
     ],
     "live_fixture_day": "2026-11-26",
-    "live_fixture_updated_utc": "2026-12-29T18:53:17.711244+00:00",
+    "live_fixture_updated_utc": "2026-12-30T18:29:41.788569+00:00",
     "rankings_updated_utc": "2026-12-28T21:32:22.984933+00:00"
   },
   "wta": {
@@ -3022,8 +3035,8 @@
         "country": "SUI"
       }
     ],
-    "updated_utc": "2026-12-29T18:53:15.733537+00:00",
-    "last_result_date": "2026-12-28",
+    "updated_utc": "2026-12-30T18:29:39.484725+00:00",
+    "last_result_date": "2026-12-29",
     "rankings_updated_utc": "2026-12-28T21:32:22.984933+00:00",
     "live_upcoming": [
       {
@@ -3246,15 +3259,28 @@
         "match_date": "2027-01-05",
         "status": "upcoming",
         "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235591",
+        "tournament": "WTA United Cup",
+        "round": "WTA",
+        "player1": "Paula Badosa",
+        "player2": "Elise Mertens",
+        "player1_country": "esp",
+        "player2_country": "bel",
+        "starts_at": "2027-01-05T23:30:00+00:00",
+        "match_date": "2027-01-05",
+        "status": "upcoming",
+        "source": "Live Tennis API"
       }
     ],
-    "live_fixture_updated_utc": "2026-12-29T18:53:17.711244+00:00"
+    "live_fixture_updated_utc": "2026-12-30T18:29:41.788569+00:00"
   },
-  "updated_utc": "2026-12-29T18:53:15.733537+00:00",
-  "last_refresh_day": "2026-12-29",
+  "updated_utc": "2026-12-30T18:29:39.484725+00:00",
+  "last_refresh_day": "2026-12-30",
   "ranking_attempt_week": "2026-48",
   "live_budget": {
-    "day": "2026-12-29",
+    "day": "2026-12-30",
     "daily_reserved": 6,
     "month": "2026-12",
     "history_reserved": 0
