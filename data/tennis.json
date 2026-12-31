@@ -3,7 +3,7 @@
   "coverage": "ATP and WTA singles; daily cached updates, not live scores",
   "usage": {
     "month": "2026-12",
-    "credits": 256
+    "credits": 264
   },
   "atp": {
     "upcoming": [],
@@ -1076,8 +1076,8 @@
         "country": "ARG"
       }
     ],
-    "updated_utc": "2026-12-30T18:29:39.484725+00:00",
-    "last_result_date": "2026-12-29",
+    "updated_utc": "2026-12-31T18:50:04.442185+00:00",
+    "last_result_date": "2026-12-30",
     "live_upcoming": [
       {
         "match_id": "lt-234984",
@@ -1315,11 +1315,732 @@
       }
     ],
     "live_fixture_day": "2026-11-26",
-    "live_fixture_updated_utc": "2026-12-30T18:29:41.788569+00:00",
+    "live_fixture_updated_utc": "2026-12-31T18:50:05.990056+00:00",
     "rankings_updated_utc": "2026-12-28T21:32:22.984933+00:00"
   },
   "wta": {
-    "upcoming": [],
+    "upcoming": [
+      {
+        "match_id": "188948",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T00:00:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Show Court 1",
+        "player1_id": "1809",
+        "player1": "Aliaksandra Sasnovich",
+        "player1_country": "BLR",
+        "seed1": null,
+        "player2_id": "2584",
+        "player2": "Maddison Inglis",
+        "player2_country": "AUS",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.711,
+          "player2": 0.289,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "2-0": 0.5,
+            "2-1": 0.211,
+            "0-2": 0.175,
+            "1-2": 0.114
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.801,
+            "-1.5": 0.744,
+            "1.5": 0.671,
+            "3.5": 0.58
+          },
+          "total_games": {
+            "expected": 21.4,
+            "over": {
+              "19.5": 0.527,
+              "20.5": 0.462
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188949",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T00:00:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Court 10",
+        "player1_id": "440",
+        "player1": "Lizette Cabrera",
+        "player1_country": "AUS",
+        "seed1": null,
+        "player2_id": "18772",
+        "player2": "Kristina Liutova",
+        "player2_country": "RUS",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.154,
+          "player2": 0.846,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "0-2": 0.644,
+            "1-2": 0.202,
+            "2-0": 0.089,
+            "2-1": 0.065
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.258,
+            "-1.5": 0.182,
+            "1.5": 0.132,
+            "3.5": 0.099
+          },
+          "total_games": {
+            "expected": 20.2,
+            "over": {
+              "18.5": 0.503,
+              "19.5": 0.428
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188952",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T00:00:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Court 14",
+        "player1_id": "5775",
+        "player1": "Anastasia Zakharova",
+        "player1_country": "RUS",
+        "seed1": null,
+        "player2_id": "906",
+        "player2": "Irina-Camelia Begu-Crivoi",
+        "player2_country": "ROU",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.539,
+          "player2": 0.461,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "2-0": 0.353,
+            "0-2": 0.294,
+            "2-1": 0.186,
+            "1-2": 0.167
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.659,
+            "-1.5": 0.58,
+            "1.5": 0.496,
+            "3.5": 0.409
+          },
+          "total_games": {
+            "expected": 21.9,
+            "over": {
+              "20.5": 0.503,
+              "21.5": 0.451
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188953",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T00:00:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Show Court 2",
+        "player1_id": "2747",
+        "player1": "Jodie Burrage",
+        "player1_country": "GBR",
+        "seed1": null,
+        "player2_id": "2974",
+        "player2": "Kayla Day",
+        "player2_country": "USA",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.244,
+          "player2": 0.756,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "0-2": 0.544,
+            "1-2": 0.212,
+            "2-0": 0.145,
+            "2-1": 0.099
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.37,
+            "-1.5": 0.281,
+            "1.5": 0.214,
+            "3.5": 0.165
+          },
+          "total_games": {
+            "expected": 21.1,
+            "over": {
+              "19.5": 0.503,
+              "20.5": 0.439
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188950",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T01:30:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Court 10",
+        "player1_id": "6413",
+        "player1": "Polina Kudermetova",
+        "player1_country": "UZB",
+        "seed1": null,
+        "player2_id": "2738",
+        "player2": "Rebecca Sramkova",
+        "player2_country": "SVK",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.558,
+          "player2": 0.442,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "2-0": 0.368,
+            "0-2": 0.28,
+            "2-1": 0.19,
+            "1-2": 0.162
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.676,
+            "-1.5": 0.598,
+            "1.5": 0.515,
+            "3.5": 0.427
+          },
+          "total_games": {
+            "expected": 21.8,
+            "over": {
+              "20.5": 0.502,
+              "21.5": 0.449
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188951",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T01:30:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Show Court 2",
+        "player1_id": "14171",
+        "player1": "Tahlia Kokkinis",
+        "player1_country": "AUS",
+        "seed1": null,
+        "player2_id": "4666",
+        "player2": "Lucia Bronzetti",
+        "player2_country": "ITA",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.256,
+          "player2": 0.744,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "0-2": 0.532,
+            "1-2": 0.212,
+            "2-0": 0.153,
+            "2-1": 0.103
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.383,
+            "-1.5": 0.294,
+            "1.5": 0.225,
+            "3.5": 0.174
+          },
+          "total_games": {
+            "expected": 21.2,
+            "over": {
+              "19.5": 0.51,
+              "20.5": 0.445
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188956",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T01:30:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Court 14",
+        "player1_id": "7150",
+        "player1": "Anastasiia Sobolieva",
+        "player1_country": "UKR",
+        "seed1": null,
+        "player2_id": "7849",
+        "player2": "Noma Noha Akugue",
+        "player2_country": "GER",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.301,
+          "player2": 0.699,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "0-2": 0.489,
+            "1-2": 0.21,
+            "2-0": 0.183,
+            "2-1": 0.118
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.433,
+            "-1.5": 0.341,
+            "1.5": 0.267,
+            "3.5": 0.209
+          },
+          "total_games": {
+            "expected": 21.4,
+            "over": {
+              "19.5": 0.532,
+              "20.5": 0.467
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188958",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T01:30:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Show Court 1",
+        "player1_id": "5705",
+        "player1": "Oleksandra Oliynykova",
+        "player1_country": "UKR",
+        "seed1": null,
+        "player2_id": "8104",
+        "player2": "Olivia Gadecki",
+        "player2_country": "AUS",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.373,
+          "player2": 0.627,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "0-2": 0.425,
+            "2-0": 0.231,
+            "1-2": 0.202,
+            "2-1": 0.142
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.507,
+            "-1.5": 0.416,
+            "1.5": 0.335,
+            "3.5": 0.266
+          },
+          "total_games": {
+            "expected": 21.7,
+            "over": {
+              "19.5": 0.557,
+              "20.5": 0.49
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188954",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T03:00:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Show Court 1",
+        "player1_id": "707",
+        "player1": "Zhang Shuai",
+        "player1_country": "CHN",
+        "seed1": null,
+        "player2_id": "2140",
+        "player2": "Storm Hunter",
+        "player2_country": "AUS",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.491,
+          "player2": 0.509,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "0-2": 0.33,
+            "2-0": 0.316,
+            "1-2": 0.179,
+            "2-1": 0.175
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.617,
+            "-1.5": 0.533,
+            "1.5": 0.449,
+            "3.5": 0.367
+          },
+          "total_games": {
+            "expected": 21.9,
+            "over": {
+              "20.5": 0.504,
+              "21.5": 0.452
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188955",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T03:00:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Court 10",
+        "player1_id": "19666",
+        "player1": "Mia Wan",
+        "player1_country": "AUS",
+        "seed1": null,
+        "player2_id": "9442",
+        "player2": "Elizara Yaneva",
+        "player2_country": "BUL",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.118,
+          "player2": 0.882,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "0-2": 0.691,
+            "1-2": 0.191,
+            "2-0": 0.068,
+            "2-1": 0.05
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.208,
+            "-1.5": 0.141,
+            "1.5": 0.099,
+            "3.5": 0.074
+          },
+          "total_games": {
+            "expected": 19.7,
+            "over": {
+              "17.5": 0.543,
+              "18.5": 0.454
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188957",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T03:00:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Court 14",
+        "player1_id": "2617",
+        "player1": "Jil Teichmann",
+        "player1_country": "SUI",
+        "seed1": null,
+        "player2_id": "3889",
+        "player2": "Katarzyna Kawa",
+        "player2_country": "POL",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.496,
+          "player2": 0.504,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "0-2": 0.326,
+            "2-0": 0.32,
+            "1-2": 0.178,
+            "2-1": 0.176
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.622,
+            "-1.5": 0.538,
+            "1.5": 0.454,
+            "3.5": 0.371
+          },
+          "total_games": {
+            "expected": 21.9,
+            "over": {
+              "20.5": 0.505,
+              "21.5": 0.452
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      },
+      {
+        "match_id": "188959",
+        "tournament_id": "970-2027",
+        "tournament": "Brisbane International presented by ANZ",
+        "season": 2027,
+        "surface": "hard",
+        "indoor": false,
+        "starts_at": "2027-01-01T03:00:00.000Z",
+        "match_date": "2027-01-01",
+        "draw": "qualifying",
+        "round": "Qualifying 1st Round",
+        "round_order": 1,
+        "court": "Show Court 2",
+        "player1_id": "10501",
+        "player1": "Maria Timofeeva",
+        "player1_country": "UZB",
+        "seed1": null,
+        "player2_id": "16002",
+        "player2": "Teodora Kostovic",
+        "player2_country": "SRB",
+        "seed2": null,
+        "winner_id": null,
+        "status": "scheduled",
+        "outcome": null,
+        "score": null,
+        "sets1": null,
+        "sets2": null,
+        "games1": null,
+        "games2": null,
+        "updated_at": "2026-12-31T18:05:46.583Z",
+        "win_prob": {
+          "player1": 0.671,
+          "player2": 0.329,
+          "model": "glicko-wta-pregame",
+          "version": 3
+        },
+        "sets_and_games": {
+          "set_scores": {
+            "2-0": 0.463,
+            "2-1": 0.208,
+            "0-2": 0.201,
+            "1-2": 0.128
+          },
+          "player1_games_margin_over": {
+            "-3.5": 0.77,
+            "-1.5": 0.707,
+            "1.5": 0.63,
+            "3.5": 0.538
+          },
+          "total_games": {
+            "expected": 21.5,
+            "over": {
+              "19.5": 0.544,
+              "20.5": 0.477
+            }
+          },
+          "model": "tennis-sets",
+          "version": 1
+        }
+      }
+    ],
     "results": [
       {
         "match_id": "187618",
@@ -3035,10 +3756,166 @@
         "country": "SUI"
       }
     ],
-    "updated_utc": "2026-12-30T18:29:39.484725+00:00",
-    "last_result_date": "2026-12-29",
+    "updated_utc": "2026-12-31T18:50:04.442185+00:00",
+    "last_result_date": "2026-12-30",
     "rankings_updated_utc": "2026-12-28T21:32:22.984933+00:00",
     "live_upcoming": [
+      {
+        "match_id": "lt-235760",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Anastasia Zakharova",
+        "player2": "Irina-Camelia Begu",
+        "player1_country": "rus",
+        "player2_country": "rou",
+        "starts_at": "2027-01-01T00:00:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235755",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Aliaksandra Sasnovich",
+        "player2": "Maddison Inglis",
+        "player1_country": "blr",
+        "player2_country": "aus",
+        "starts_at": "2027-01-01T00:00:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235750",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Kayla Day",
+        "player2": "Jodie Burrage",
+        "player1_country": "usa",
+        "player2_country": "gbr",
+        "starts_at": "2027-01-01T00:00:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235751",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Lizette Cabrera",
+        "player2": "Kristina Liutova",
+        "player1_country": "aus",
+        "player2_country": "rus",
+        "starts_at": "2027-01-01T00:00:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235754",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Oleksandra Oliynykova",
+        "player2": "Olivia Gadecki",
+        "player1_country": "ukr",
+        "player2_country": "aus",
+        "starts_at": "2027-01-01T01:30:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235752",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Lucia Bronzetti",
+        "player2": "Tahlia Kokkinis",
+        "player1_country": "ita",
+        "player2_country": "aus",
+        "starts_at": "2027-01-01T01:30:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235753",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Polina Kudermetova",
+        "player2": "Rebecca Šramková",
+        "player1_country": "uzb",
+        "player2_country": "svk",
+        "starts_at": "2027-01-01T01:30:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235756",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Noma Noha Akugue",
+        "player2": "Anastasiia Sobolieva",
+        "player1_country": "ger",
+        "player2_country": "ukr",
+        "starts_at": "2027-01-01T01:30:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235758",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Teodora Kostovic",
+        "player2": "Maria Timofeeva",
+        "player1_country": "srb",
+        "player2_country": "uzb",
+        "starts_at": "2027-01-01T03:00:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235761",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Shuai Zhang",
+        "player2": "Storm Hunter",
+        "player1_country": "chn",
+        "player2_country": "usa",
+        "starts_at": "2027-01-01T03:00:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235759",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Elizara Yaneva",
+        "player2": "Mia Wan",
+        "player1_country": "bul",
+        "player2_country": "aus",
+        "starts_at": "2027-01-01T03:00:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
+      {
+        "match_id": "lt-235757",
+        "tournament": "WTA Brisbane",
+        "round": "WTA · SF",
+        "player1": "Katarzyna Kawa",
+        "player2": "Jil Teichmann",
+        "player1_country": "pol",
+        "player2_country": "sui",
+        "starts_at": "2027-01-01T03:00:00+00:00",
+        "match_date": "2027-01-01",
+        "status": "upcoming",
+        "source": "Live Tennis API"
+      },
       {
         "match_id": "lt-234981",
         "tournament": "WTA United Cup",
@@ -3274,13 +4151,13 @@
         "source": "Live Tennis API"
       }
     ],
-    "live_fixture_updated_utc": "2026-12-30T18:29:41.788569+00:00"
+    "live_fixture_updated_utc": "2026-12-31T18:50:05.990056+00:00"
   },
-  "updated_utc": "2026-12-30T18:29:39.484725+00:00",
-  "last_refresh_day": "2026-12-30",
+  "updated_utc": "2026-12-31T18:50:04.442185+00:00",
+  "last_refresh_day": "2026-12-31",
   "ranking_attempt_week": "2026-48",
   "live_budget": {
-    "day": "2026-12-30",
+    "day": "2026-12-31",
     "daily_reserved": 6,
     "month": "2026-12",
     "history_reserved": 0
