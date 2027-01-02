@@ -1,5 +1,5 @@
 {
-  "updated_utc": "2026-12-30 23:28",
+  "updated_utc": "2027-01-02 05:47",
   "source": "OpenLigaDB",
   "license": "ODbL-1.0",
   "competition": "Premier League",
@@ -369,8 +369,9 @@
       "kickoff_uk": "01 Jan 20:00",
       "home": "Leeds United",
       "away": "Everton FC",
-      "score": null,
-      "status": "Scheduled / in progress"
+      "score": "3–1",
+      "status": "Finished",
+      "score_source": "OpenLigaDB"
     },
     {
       "kickoff_utc": "2027-01-02T12:30:00+00:00",
@@ -581,6 +582,24 @@
       "gd": 25
     },
     {
+      "team": "Leeds United",
+      "played": 19,
+      "won": 9,
+      "drawn": 6,
+      "lost": 4,
+      "gf": 30,
+      "ga": 15,
+      "points": 33,
+      "form": [
+        "D",
+        "W",
+        "L",
+        "W",
+        "W"
+      ],
+      "gd": 15
+    },
+    {
       "team": "FC Liverpool",
       "played": 18,
       "won": 9,
@@ -597,24 +616,6 @@
         "W"
       ],
       "gd": 10
-    },
-    {
-      "team": "Leeds United",
-      "played": 18,
-      "won": 8,
-      "drawn": 6,
-      "lost": 4,
-      "gf": 27,
-      "ga": 14,
-      "points": 30,
-      "form": [
-        "W",
-        "D",
-        "W",
-        "L",
-        "W"
-      ],
-      "gd": 13
     },
     {
       "team": "Brentford F.C.",
@@ -762,21 +763,21 @@
     },
     {
       "team": "Everton FC",
-      "played": 18,
+      "played": 19,
       "won": 4,
       "drawn": 7,
-      "lost": 7,
-      "gf": 18,
-      "ga": 25,
+      "lost": 8,
+      "gf": 19,
+      "ga": 28,
       "points": 19,
       "form": [
+        "L",
+        "L",
+        "L",
         "D",
-        "L",
-        "L",
-        "L",
-        "D"
+        "L"
       ],
-      "gd": -7
+      "gd": -9
     },
     {
       "team": "Manchester United FC",
